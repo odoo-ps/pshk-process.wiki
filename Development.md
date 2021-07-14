@@ -10,8 +10,6 @@ Adapt your environment by fetching the User's Production DB since that will be t
 Use [Support Tool](https://github.com/odoo/support-tools) to fetch/restore databases and use it for your test environment. 
 
 ## Coding
-TESTING: https://pt-cnc-disain-nusantara2-test.odoo.com/
-
 
 For SH, checkout from production branch as {version_no}-{task_id}-{trigram}.  
 For Saas, checkout from company's branch as {version_no}-{company_name}-{trigram} if exist. Else, checkout from main to create branch {version_no}-{company_name} first.
