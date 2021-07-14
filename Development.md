@@ -1,6 +1,6 @@
 **Responsible**: TC  
 **Responsibility**: Coding, Push to test DB, Record what you've done,  
-**Next Stage**: Functional Consultant
+**Next Stage**: Functional Testing
 
 ## General
 Most part of this stage is completing the development and try to keep it within the estimated time. 
