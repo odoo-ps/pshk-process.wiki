@@ -20,4 +20,4 @@ For Saas, zip your module -> Go to test DB link (debug mode) -> Apps -> Import M
 For SH, push development to staging as intstructed by FC.
 
 ## After
-Ping FC that your development is ready.
+Ping FC that your development is ready. Move stage to Functional Testing.
