@@ -4,6 +4,9 @@
 **Responsibility**: Add details of the task.  
 **Next Stage**: Analysis
 
+## Setting Fields
+Task Owner => FC
+
 ## General
 
 FC has to decide whether customization is required for their requirement. Before asking for customization, you can try to see if any workaround solution with standard Odoo is possible. 
