@@ -18,4 +18,7 @@ If it's SH, as much as possible try to override existing functions (and calling 
 
 2. Try finding similar previous developments that may help this development to be easier.
 
-3. During Peer review of the tech analysis, make inputs on improving the analysis.
+## After writing
+1. Reviewer ask for review from FJA and/or others. Peers should be making inputs and try to see if it's simiilar to any previous development they did. This may help a lot.
+
+2. Post the analysis to task and move the status to "Waiting For Client Go" as well as informing the Task Owner that estimation is completed. Put the analysis itself on "Posted" state.
