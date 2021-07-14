@@ -19,5 +19,7 @@ Once your code has fulfilled the requirements, push it to test DB.
 For Saas, zip your module -> Go to test DB link (debug mode) -> Apps -> Import Module
 For SH, push development to staging as intstructed by FC.
 
+Before pushing to test DB, squash multiple commits of the same module together so that you can remember module names easily
+
 ## After
 Ping FC that your development is ready. Move stage to Functional Testing.
