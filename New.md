@@ -2,7 +2,7 @@
 
 **Responsibile**: FC  
 **Responsibility**: Add details of the task.  
-**Next Stage**: Planning
+**Next Stage**: Analysis
 
 ## General
 
@@ -56,4 +56,4 @@ Here are some recommended way to write for particular cases:
 - May need to directly talk to TC if quite complicated to put in words. Or you can do screen record as well.
 
 ## On Completion
-Once you think the details are filled in and ready for TC to look at, move the stage to **Planning**.
+Once you think the details are filled in and ready for TC to look at, move the stage to **Analysis**.
