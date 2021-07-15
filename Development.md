@@ -29,5 +29,9 @@ Before pushing to test DB, squash multiple commits of the same module together s
 Ping FC that your development is ready. Move stage to Functional Testing.
 
 
-## Proposition
-For each branch to do when developing, 
+## Using Git
+For every development you are doing, always prepare 2 branches:
+1. **Push Branch**: One branch holds only one commit. This branch is the one that should be used for pushing to database and for review. SHould be in remote repo.
+2. **Dev Branch**: One branch is for development purposes. Keep all commits here and any changes done here is adapted to main branch. Not necessary to be pushed to remote repo.
+
+In Branch 1, keep commits to only one by squashing/rebasing commits together. Whenever there is any dev updated or added on branch 2, cherry-pick it and squash again. VSCode's GitLens provides a good interface to do this. 
