@@ -24,6 +24,9 @@ For Saas, zip your module -> Go to test DB link (debug mode) -> Apps -> Import M
 For SH, push development to staging as intstructed by FC.
 
 Before pushing to test DB, squash multiple commits of the same module together so that you can remember module names easily.
+```shell
+git rebase -i HEAD~<num> # choose the first one and use fixup on the rest
+```
 
 ## After
 Ping FC that your development is ready. Move stage to Functional Testing.
