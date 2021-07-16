@@ -5,42 +5,42 @@
 **Next Stage**: Analysis  
 **Objective**:  Making client's requirements as clear as possible.
 
-## Setting Fields
-Parent Task => Client Pack
-Task Owner => FC
-
 ## General
 
 FC has to decide whether customization is required for their requirement. Before asking for customization, you can try to see if any workaround solution with standard Odoo is possible. 
 
-When FC has decided that the only solution is through customization, create the task by duplicating Sub-task template. Try to fill in as much detail as possible.
+When FC has decided that the only solution is through customization, create the task and fill in details of the task.
+
+## Start
+Create New task,  
+[[https://github.com/odoo-ps/pshk-process/blob/master/img/New/task_detail.png]]
+
+
 
 ## Writing Details
-Here are some suggestions on how to write a task details.
+Here are some things to note when creating task.
 
 ----
 (*Upper Section*)  
-{SaaS/SH}  v{version number} (i.e. Saas v14}  
-If SH, give the link to SH Project Page.  
-
-
-If Saas, specify:   
-TEST DB: ....  
-Production DB: ...
+[[https://github.com/odoo-ps/pshk-process/blob/master/img/New/upper_section.png]]  
+Fill in the DBs and it's highly appreciated if you include **TEST CASES** when possible. It will help let TC do basic testing as well.
 
 ----
-(*Business Requirement*)  
-Write a more abstract analysis. Explain general requirements as to what the client wants to achieve and more importantly **WHY** the client wants it. These details might help a lot in convincing TC to do the development. 
+(*Task Description*)
 
-i.e.  
-Client would like to .....  
-The reason why the client would like this is because ....
+[[https://github.com/odoo-ps/pshk-process/blob/master/img/New/task_desc.png]]
 
-----
-(*Functional Analysis*)  
-Write more detailed analysis on how the requirement should be reflected in odoo system. Elaborating through images/videos/demonstration is highly encouraged.  
+**Business Need**: More ABSTRACT analysis. Give high level overview of WHAT client wants to achieve and WHY they need it. Will help TC a lot especially to provide alternative solutions.  
 
-Here are some recommended way to write for particular cases:
+```text
+Client would like to .....
+The client likes to have this development because ....
+```
+
+**Functional Analysis**: Write more detailed analysis on how the requirement should be reflected in odoo system. Elaborating through images/videos/demonstration is highly encouraged.  
+
+## Recommendations
+Here are some recommendations on how to write functional analysis of the task.
 
 1. New Fields
 - Give the field description label.
