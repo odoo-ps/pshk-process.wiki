@@ -1,6 +1,7 @@
 **Responsible**: TC  
 **Responsibility**: Give technical analysis, push back any non-sense requests, give time and L.O.C estimation, ask for peer review on analysis.  
-**Next**: Client Validation
+**Next**: Client Validation  
+**Objective**: Giving a backend/technical analysis that is implementable during development.
 
 ## General
 TC looks at the functional details listed by FC and digs deeper into the problem from a backend perspective.  
@@ -22,4 +23,5 @@ If it's SH, as much as possible try to override existing functions (and calling 
 ## After writing
 1. Reviewer ask for review from FJA and/or others. Peers should be making inputs and try to see if it's simiilar to any previous development they did. This may help a lot.
 
-2. Once it has passed review, copy the Analysis and put on task under "Technical Analysis"  
+2. Once it has passed review, copy the Analysis and put it on task under "Technical Analysis" Section. Move the analysis itself to "Posted" stage.  
+[[https://github.com/odoo-ps/pshk-process/blob/master/img/Analysis/copy_analysis.png]]
