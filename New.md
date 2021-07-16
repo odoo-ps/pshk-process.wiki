@@ -1,4 +1,3 @@
-# New
 
 **Responsibile**: FC  
 **Responsibility**: Add details of the task.  
