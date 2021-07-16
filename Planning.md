@@ -1,7 +1,7 @@
 **Responsible**: TC
 **Responsibility**: Take tasks, choose with priority.
-**Next**: Development
-
+**Next**: Deveopment  
+**Objective**: The TC for dev reading through tech and functional analysis to plan out his developments.
 
 ## General
 TC should always be aware of tasks that are in planning.  
@@ -15,4 +15,4 @@ Take your time in reading through the functional and technical analysis and ask 
 3. Tasks that are the oldest.
 
 ## After
-When you are doing the dev itself, move the stage to Development Stage
+When you are working on the task itself, move the stage to "Development".
