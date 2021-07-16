@@ -22,7 +22,7 @@ Here are some things to note when creating task.
 ----
 (*Upper Section*)  
 [[https://github.com/odoo-ps/pshk-process/blob/master/img/New/upper_section.png]]  
-Fill in the DBs and it's highly appreciated if you include **TEST CASES** when possible. It will help let TC do basic testing as well.
+Fill in the DBs and it's highly appreciated if you include **TEST CASES** when possible. It will help let TC do basic testing during development.
 
 ----
 (*Task Description*)
