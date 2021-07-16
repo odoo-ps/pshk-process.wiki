@@ -2,7 +2,8 @@
 
 **Responsibile**: FC  
 **Responsibility**: Add details of the task.  
-**Next Stage**: Analysis
+**Next Stage**: Analysis  
+**Objective**:  Making client's requirements as clear as possible.
 
 ## Setting Fields
 Parent Task => Client Pack
