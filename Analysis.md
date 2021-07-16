@@ -2,12 +2,13 @@
 **Responsibility**: Give technical analysis, push back any non-sense requests, give time and L.O.C estimation, ask for peer review on analysis.  
 **Next**: Client Validation
 
-## Setting Fields
-Reviewer => TC
-
 ## General
 TC looks at the functional details listed by FC and digs deeper into the problem from a backend perspective.  
 Use [Ps Tools](https://ps-tools.odoo.com/) to write the analysis.
+
+## Setting Task Details
+[[https://github.com/odoo-ps/pshk-process/blob/master/img/Analysis/analysis_assigned.png]]
+Set the reviewer to TC
 
 ## Writing Tech Analysis
 Paste the task's ID to Task ID, the details will be filled in afterward. 
@@ -21,4 +22,4 @@ If it's SH, as much as possible try to override existing functions (and calling 
 ## After writing
 1. Reviewer ask for review from FJA and/or others. Peers should be making inputs and try to see if it's simiilar to any previous development they did. This may help a lot.
 
-2. Post the analysis to task and move the status to "Waiting For Client Go" as well as informing the Task Owner that estimation is completed. Put the analysis itself on "Posted" state.
+2. Once it has passed review, copy the Analysis and put on task under "Technical Analysis"  
