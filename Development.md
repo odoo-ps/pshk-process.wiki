@@ -1,9 +1,10 @@
 **Responsible**: TC  
 **Responsibility**: Coding, Push to test DB, Record what you've done,  
-**Next Stage**: Functional Testing
+**Next Stage**: Functional Testing  
+**Objective**: Fulfilling requirement of client through implementation.  
 
 ## General
-Most part of this stage is completing the development and try to keep it within the estimated time. 
+Most part of this stage is completing the development and try to keep it within the estimated time. Priority is on quality.
 
 ## Pre-coding
 Adapt your environment by fetching the User's Production DB since that will be the DB you merge your code to. 
