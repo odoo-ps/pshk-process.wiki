@@ -1,7 +1,7 @@
 # Directory
 
 <ul style="list-style: none">
-	<li>Stages</li>
+	<li>Saas Customization</li>
 	<ul style="list-style-type: square">
 		<li><a href="https://github.com/odoo-ps/pshk-process/wiki/1.-New">1. New</a></li>
 		<li><a href="https://github.com/odoo-ps/pshk-process/wiki/2.-Analysis">2. Analysis</a></li>
