@@ -1,4 +1,14 @@
-<ul>
-<li> 1 </li>
-<li> 2 </li>
+# Guide
+
+<ul style="list-style-type: none">
+	<li>Stages</li>
+	<ul style="list-style-type: georgian">
+		<li><a href="https://github.com/odoo-ps/pshk-process/wiki/1.-New">1. New</a></li>
+		<li><a href="https://github.com/odoo-ps/pshk-process/wiki/2.-Analysis">2. Analysis</a></li>
+		<li><a href="https://github.com/odoo-ps/pshk-process/wiki/3.-Waiting-For-Client-Go">3. Waiting for Client Go</a></li>
+		<li><a href="https://github.com/odoo-ps/pshk-process/wiki/4.-Planning">4. Planning</a></li>
+		<li><a href="https://github.com/odoo-ps/pshk-process/wiki/5.-Development">5. Development</a></li>
+		<li><a href="https://github.com/odoo-ps/pshk-process/wiki/6.-Functional-Testing">6. Functional Testing</a></li>
+		<li><a href="https://github.com/odoo-ps/pshk-process/wiki/7.-Code-Review">7. Code Review</a></li>
+	</ul>
 </ul>
