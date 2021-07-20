@@ -1,8 +1,8 @@
 # Directory
 
-<ul style="list-style-type: none">
+<ul style="list-style: none">
 	<li>Stages</li>
-	<ul style="list-style-type: georgian">
+	<ul style="list-style-type: square">
 		<li><a href="https://github.com/odoo-ps/pshk-process/wiki/1.-New">1. New</a></li>
 		<li><a href="https://github.com/odoo-ps/pshk-process/wiki/2.-Analysis">2. Analysis</a></li>
 		<li><a href="https://github.com/odoo-ps/pshk-process/wiki/3.-Waiting-For-Client-Go">3. Waiting for Client Go</a></li>
