@@ -10,5 +10,6 @@
 		<li><a href="https://github.com/odoo-ps/pshk-process/wiki/5.-Development">5. Development</a></li>
 		<li><a href="https://github.com/odoo-ps/pshk-process/wiki/6.-Functional-Testing">6. Functional Testing</a></li>
 		<li><a href="https://github.com/odoo-ps/pshk-process/wiki/7.-Code-Review">7. Code Review</a></li>
+		<li><a href="https://github.com/odoo-ps/pshk-process/wiki/8.-Client-Validation">8. Client Validation</a></li>
 	</ul>
 </ul>
