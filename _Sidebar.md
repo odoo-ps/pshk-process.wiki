@@ -13,6 +13,7 @@
 		<li><a href="https://github.com/odoo-ps/pshk-process/wiki/7.-Code-Review">7. Code Review</a></li>
 		<li><a href="https://github.com/odoo-ps/pshk-process/wiki/8.-Client-Validation">8. Client Validation</a></li>
 		<li><a href="https://github.com/odoo-ps/pshk-process/wiki/9.-Fail-Validation">9. Fail Validation</a></li>
-		<li><a href="https://github.com/odoo-ps/pshk-process/wiki/10.-Done">10. Done</a></li>
+		<li><a href="https://github.com/odoo-ps/pshk-process/wiki/10.-Merge">10. Merge</a></li>
+		<li><a href="https://github.com/odoo-ps/pshk-process/wiki/11.-Done">11. Done</a></li>
 	</ul>
 </ul>
