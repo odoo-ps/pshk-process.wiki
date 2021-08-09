@@ -1,6 +1,7 @@
 # Directory
 
 <ul style="list-style: none">
+        <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Visual-Code-Setup">Visual Code Setup</a></li>
         <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Technical-training-requests">Training Request</a></li>
 	<li><a href="https://github.com/odoo-ps/pshk-process/wiki">Saas Customization</a></li>
 	<ul style="list-style-type: square">
