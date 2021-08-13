@@ -23,11 +23,6 @@ copier -f --vcs-ref=14.0-pre-commit-config copy git@github.com:odoo-ps/psbe-ps-t
 pre-commit install
 ```
 
-### Test it
-```
-pre-commit run --all-files
-```
-
 It will now run every tome you make a commit on this repository.
 
 # Every day usage
