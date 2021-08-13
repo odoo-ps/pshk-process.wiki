@@ -1,21 +1,29 @@
 # Directory
 
 <ul style="list-style: none">
+    <li>Technical Process</a></li>
+    <ul style="list-style-type: square">
         <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Pre-Commit-Setup">Pre Commit Setup</a></li>
         <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Visual-Code-Setup">Visual Code Setup</a></li>
+    </ul>
+
+    <li><a href="https://github.com/odoo-ps/pshk-process/wiki">Saas Customization</a></li>
+    <ul style="list-style-type: square">
+        <li><a href="https://github.com/odoo-ps/pshk-process/wiki/1.-New">1. New</a></li>
+        <li><a href="https://github.com/odoo-ps/pshk-process/wiki/2.-Analysis">2. Analysis</a></li>
+        <li><a href="https://github.com/odoo-ps/pshk-process/wiki/3.-Waiting-For-Client-Go">3. Waiting for Client Go</a></li>
+        <li><a href="https://github.com/odoo-ps/pshk-process/wiki/4.-Planning">4. Planning</a></li>
+        <li><a href="https://github.com/odoo-ps/pshk-process/wiki/5.-Development">5. Development</a></li>
+        <li><a href="https://github.com/odoo-ps/pshk-process/wiki/6.-Functional-Testing">6. Functional Testing</a></li>
+        <li><a href="https://github.com/odoo-ps/pshk-process/wiki/7.-Code-Review">7. Code Review</a></li>
+        <li><a href="https://github.com/odoo-ps/pshk-process/wiki/8.-Client-Validation">8. Client Validation</a></li>
+        <li><a href="https://github.com/odoo-ps/pshk-process/wiki/9.-Fail-Validation">9. Fail Validation</a></li>
+        <li><a href="https://github.com/odoo-ps/pshk-process/wiki/10.-Merge">10. Merge</a></li>
+        <li><a href="https://github.com/odoo-ps/pshk-process/wiki/11.-Done">11. Done</a></li>
+    </ul>
+
+    <li>Partner Requests</a></li>
+    <ul style="list-style-type: square">
         <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Technical-training-requests">Training Request</a></li>
-	<li><a href="https://github.com/odoo-ps/pshk-process/wiki">Saas Customization</a></li>
-	<ul style="list-style-type: square">
-		<li><a href="https://github.com/odoo-ps/pshk-process/wiki/1.-New">1. New</a></li>
-		<li><a href="https://github.com/odoo-ps/pshk-process/wiki/2.-Analysis">2. Analysis</a></li>
-		<li><a href="https://github.com/odoo-ps/pshk-process/wiki/3.-Waiting-For-Client-Go">3. Waiting for Client Go</a></li>
-		<li><a href="https://github.com/odoo-ps/pshk-process/wiki/4.-Planning">4. Planning</a></li>
-		<li><a href="https://github.com/odoo-ps/pshk-process/wiki/5.-Development">5. Development</a></li>
-		<li><a href="https://github.com/odoo-ps/pshk-process/wiki/6.-Functional-Testing">6. Functional Testing</a></li>
-		<li><a href="https://github.com/odoo-ps/pshk-process/wiki/7.-Code-Review">7. Code Review</a></li>
-		<li><a href="https://github.com/odoo-ps/pshk-process/wiki/8.-Client-Validation">8. Client Validation</a></li>
-		<li><a href="https://github.com/odoo-ps/pshk-process/wiki/9.-Fail-Validation">9. Fail Validation</a></li>
-		<li><a href="https://github.com/odoo-ps/pshk-process/wiki/10.-Merge">10. Merge</a></li>
-		<li><a href="https://github.com/odoo-ps/pshk-process/wiki/11.-Done">11. Done</a></li>
-	</ul>
+    </ul>
 </ul>
