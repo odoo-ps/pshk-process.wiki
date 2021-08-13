@@ -6,7 +6,6 @@
         <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Pre-Commit-Setup">Pre Commit Setup</a></li>
         <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Visual-Code-Setup">Visual Code Setup</a></li>
     </ul>
-
     <li><a href="https://github.com/odoo-ps/pshk-process/wiki">Saas Customization</a></li>
     <ul style="list-style-type: square">
         <li><a href="https://github.com/odoo-ps/pshk-process/wiki/1.-New">1. New</a></li>
@@ -21,7 +20,6 @@
         <li><a href="https://github.com/odoo-ps/pshk-process/wiki/10.-Merge">10. Merge</a></li>
         <li><a href="https://github.com/odoo-ps/pshk-process/wiki/11.-Done">11. Done</a></li>
     </ul>
-
     <li>Partner Requests</a></li>
     <ul style="list-style-type: square">
         <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Technical-training-requests">Training Request</a></li>
