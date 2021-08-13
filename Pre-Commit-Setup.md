@@ -1,0 +1,33 @@
+# Info
+
+### What is it ?
+pre-commit is a git hook script that will run every time you make a commit.
+It will format your code automatically to the standard of the PS so we can collaborate better.
+It might sometime not format your code but log the issues it is then your job to fix them so all the tests pass.
+
+### Official Documentation
+https://pre-commit.com/
+
+### Odoo PS pre-commit Repository
+https://github.com/odoo-ps/psbe-ps-tech-tools/tree/14.0-pre-commit-config
+
+# Setup
+### Install 
+```
+pip3 install copier pre-commit
+```
+
+### You have to activate pre-commit in every repository you work on
+```
+copier -f --vcs-ref=14.0-pre-commit-config copy git@github.com:odoo-ps/psbe-ps-tech-tools.git .
+pre-commit install
+```
+
+### Test it
+```
+pre-commit run --all-files
+```
+
+It will now run every tome you make a commit on this repository.
+
+
