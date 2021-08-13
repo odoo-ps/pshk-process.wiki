@@ -23,7 +23,7 @@ copier -f --vcs-ref=14.0-pre-commit-config copy git@github.com:odoo-ps/psbe-ps-t
 pre-commit install
 ```
 
-It will now run every tome you make a commit on this repository.
+It will now run every time you make a commit on this repository.
 
 # Every day usage
 ### If you are working on a module that was made without pre-commit
