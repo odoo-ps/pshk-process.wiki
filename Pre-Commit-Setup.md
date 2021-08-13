@@ -33,5 +33,11 @@ It will now run every tome you make a commit on this repository.
 # Every day usage
 ### If you are working on a module that was made without pre-commit
 First make a commit with all the pre-commit changes to the original module (message: [REF] name_of_module: pre-commit)
+To run pre-commit on one module only
+```
+git ls-files -- 'module_name/*' | xargs pre-commit run --files
+# Fix manually the potential errors
+git commit -m "[REF] name_of_module: pre-commit"
+```
 
 Then start your development and make a separate commit for your implementation.
