@@ -35,8 +35,9 @@ export DIR=addons,../enterprise,../design-themes
         "--ignore=E501,E301,E302,E128,F401"
     ],
     "files.exclude": {
-        "/pycache": true,
-        "/*.pyc": true
+        "**/__pycache__": true,
+        "**/*.pyc": true,
+        "**/venv": true,
     },
     "editor.fontFamily": "'Menlo for Powerline', Monaco, 'Droid Sans Mono', monospace, 'Droid Sans Fallback'",
     "workbench.editorAssociations": {
