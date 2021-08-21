@@ -5,7 +5,7 @@
     <ul style="list-style-type: square">
         <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Presales">Presales</a></li>
     </ul>
-    <li>Partner Precess</a></li>
+    <li>Partner Process</a></li>
     <ul style="list-style-type: square">
         <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Technical-training-requests">Training Request</a></li>
     </ul>
