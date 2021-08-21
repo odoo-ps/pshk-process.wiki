@@ -13,7 +13,7 @@
 ### .bashrc
 
 ```bash
-sv() { source ~/.venv//bin/activate; }
+sv() { source ~/.venv/$1/bin/activate; }
 alias py='python3'
 export DIR=addons,../enterprise,../design-themes
 ```
