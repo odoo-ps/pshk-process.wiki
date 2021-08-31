@@ -10,7 +10,7 @@ This is a training that the partner/customer can do on his own.
 
 If they have questions it is possible to get a pack that will be used for Q&A only.
 
-We will not do any presentation nor provide any course on the topics of the training (Then training in India is there for that).
+We will not do any presentation nor provide any course on the topics of the training (The training in India is there for that).
 
 We will answer their question on the training if they are stuck or don't understand something.
 
