@@ -1,7 +1,7 @@
 # PS-TECH HK ONBOARDING
 
-**CONGRATULATIONS AND WELCOME ONBOARD**
-Odoo Airlines is soon departing with no destination in mind...
+**CONGRATULATIONS AND WELCOME ONBOARD**  
+Odoo Airlines is soon departing with no destination in mind...  
 Before departing, we will need to train you properly as one of our crew members so that we can safely ride the plane. 
 
 After 3 months of training, I hope that you will remain a part of us and help us grow even bigger so we can get a bigger plane, someday maybe a rocket (?)
