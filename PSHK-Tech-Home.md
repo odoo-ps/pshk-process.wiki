@@ -6,7 +6,7 @@ Before departing, we will need to train you properly as one of our crew members 
 
 After 3 months of training, I hope that you will remain a part of us and help us grow even bigger so we can get a bigger plane, someday maybe a rocket (?)
 
-In any case let's get you acquainted with some of your crewmates that will help you along the way.
+In any case let's get you acquainted with some of your mates that will help you along the way.
 
 
 **Captain**: *FJA*  
