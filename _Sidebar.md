@@ -28,4 +28,10 @@
         <li><a href="https://github.com/odoo-ps/pshk-process/wiki/10.-Merge">10. Merge</a></li>
         <li><a href="https://github.com/odoo-ps/pshk-process/wiki/11.-Done">11. Done</a></li>
     </ul>
+    <li><a href="https://github.com/odoo-ps/pshk-process/wiki/PSHK-Tech-Onboarding">HK Tech Onboarding</a></li>
+    <ul style="list-style-type: square">
+        <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Odoo-Installation>1. Installation</a></li>
+        <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Functional-Training">2. Functional Training</a></li>
+        <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Technical-Training">3. Technical Training</a></li>
+    </ul>
 </ul>
