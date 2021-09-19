@@ -61,10 +61,10 @@ host    replication     all             ::1/128                 md5
 
 After connecting you should be able to access any db and tables. 
 
-All models represent the table where model: x.y => table x_y. 
-I.e.
-sale.order => sale_order
-sale.order.line => sale_order_line
+All models represent the table where model: x.y => table x_y.  
+I.e.  
+sale.order => sale_order  
+sale.order.line => sale_order_line  
 ....
 
 Compare the models and fields with table and columns.
