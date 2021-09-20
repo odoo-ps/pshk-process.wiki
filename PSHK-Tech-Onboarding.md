@@ -16,8 +16,8 @@ In any case let's get you acquainted with some of your mates that will help you 
 **Passenger**: *NNI*  
 
 Here some steps to take first before handling your first tasks:
-1. Odoo Installation
-2. Functional Training
-3. Technical Training
-4. Odoo PS Tools to Install
+1. [Odoo Installation](https://github.com/odoo-ps/pshk-process/wiki/Odoo-Installation)
+2. [Functional Training](https://github.com/odoo-ps/pshk-process/wiki/Functional-Training)
+3. [Technical Training](https://github.com/odoo-ps/pshk-process/wiki/Technical-Training)
+4. [Odoo PS Tools to Install](https://github.com/odoo-ps/pshk-process/wiki/PS-Tools)
  
