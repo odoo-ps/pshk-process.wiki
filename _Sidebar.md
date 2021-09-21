@@ -3,6 +3,9 @@
 <ul style="list-style: none">
     <li>General Process</a></li>
     <ul style="list-style-type: square">
+        <li><a href="https://github.com/odoo-ps/pshk-process/wiki/General-Rules">General</a></li>
+    </ul>
+    <ul style="list-style-type: square">
         <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Presales">Presales</a></li>
     </ul>
     <li>Partner Process</a></li>
