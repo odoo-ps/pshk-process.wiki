@@ -1,5 +1,5 @@
 # Development
-* Any bug related to a development should be reported under the `PSHK Maintenance` project
+* Any bug related to a development in production should be reported under the `PSHK Maintenance` project
 
 # SH Development
 * We only make development for customers that have their repository hosted on the odoo-ps organisation
