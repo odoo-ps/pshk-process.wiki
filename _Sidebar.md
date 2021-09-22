@@ -37,5 +37,6 @@
         <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Functional-Training">2. Functional Training</a></li>
         <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Technical-Training">3. Technical Training</a></li>
         <li><a href="https://github.com/odoo-ps/pshk-process/wiki/PS-Tools">4. PS Tools</a></li>
+        <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Debugging">5. Debugging</a></li>
     </ul>
 </ul>
