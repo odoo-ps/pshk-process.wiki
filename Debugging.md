@@ -55,3 +55,5 @@ Follow these steps:
 - args: all arguments to be supplied to odoo-bin
 4. Try running
 ![Image3](https://github.com/odoo-ps/pshk-process/blob/master/img/VSCode/vscode_3.png)
+5. Put breakpoints on the code.Hover of the line number and red circle should appear. ![VSCode 4](https://github.com/odoo-ps/pshk-process/blob/master/img/VSCode/vscode_4.png)
+6. When you run your code, it will stop the line you have chosen as your breakpoint. ![VSCode 5](https://github.com/odoo-ps/pshk-process/blob/master/img/VSCode/vscode_5.png)
