@@ -57,3 +57,29 @@ Follow these steps:
 ![Image3](https://github.com/odoo-ps/pshk-process/blob/master/img/VSCode/vscode_3.png)
 5. Put breakpoints on the code.Hover of the line number and red circle should appear. ![VSCode 4](https://github.com/odoo-ps/pshk-process/blob/master/img/VSCode/vscode_4.png)
 6. When you run your code, it will stop the line you have chosen as your breakpoint. ![VSCode 5](https://github.com/odoo-ps/pshk-process/blob/master/img/VSCode/vscode_5.png)
+
+---
+
+## Python PUDB
+PUDB is a very helpful debugger to put debugging capability in **ANY** python code. Although the VSCode debugging is powerful and user-friendly, some developments we are going to do may not be able to be covered by it. More example of this will explained later.
+
+1. Install pudb using your virtual environment
+```
+pip3 install pudb
+```
+
+2. Modify the code. Only do this locally. 
+
+![Modif 1](https://github.com/odoo-ps/pshk-process/blob/master/img/VSCode/vscode_6.png)
+![Modif 2](https://github.com/odoo-ps/pshk-process/blob/master/img/VSCode/vscode_7.png)
+![Modif 3](https://github.com/odoo-ps/pshk-process/blob/master/img/VSCode/vscode_8.png)
+![Modif 4](https://github.com/odoo-ps/pshk-process/blob/master/img/VSCode/vscode_9.png)
+![Modif 5](https://github.com/odoo-ps/pshk-process/blob/master/img/VSCode/vscode_10.png)
+
+3. Debugging with pudb. If you are in python file, don't forget to import pudb on the beginning of the file. Put breakpoint by inserting:
+```python
+pudb.set_trace()
+```
+![Modif 5](https://github.com/odoo-ps/pshk-process/blob/master/img/VSCode/vscode_11.png)
+![Modif 5](https://github.com/odoo-ps/pshk-process/blob/master/img/VSCode/vscode_12.png)
+which when you run the code will pop open and show the console for debugging. You can learn more about commands on the [pudb link](https://documen.tician.de/pudb/)
