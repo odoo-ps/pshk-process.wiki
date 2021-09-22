@@ -24,3 +24,6 @@ You should be added to Odoo PS Group to access this repository. You can ask FJA 
 The tool is used for mainly 2 things, 
 1. Get customization modules (studio, user-created, dev based) from user database.
 2. Extracting Analysis (made with Ps-tools) into a module. This is odoo-bin scaffold with some files that are relevant to the task.
+
+## 3. Odoo PS Chrome Extension
+There is a private chrome extension for odoo support that helps us get access to client's database. You can find the link [here](https://chrome.google.com/webstore/detail/odoo-ps/cfapigomnhlihbpldjnhippebihabhfd). To access it, ask FJA to add your email to the google group.
