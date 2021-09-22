@@ -83,3 +83,17 @@ pudb.set_trace()
 ![Modif 5](https://github.com/odoo-ps/pshk-process/blob/master/img/VSCode/vscode_11.png)
 ![Modif 5](https://github.com/odoo-ps/pshk-process/blob/master/img/VSCode/vscode_12.png)
 which when you run the code will pop open and show the console for debugging. You can learn more about commands on the [pudb link](https://documen.tician.de/pudb/)
+
+---
+
+## Javascript Debug
+You can only debug javascript when it is loaded. I hope you are using chrome to do this.
+
+Install this [chrome extension](https://chrome.google.com/webstore/detail/odoo-debug/hmdmhilocobgohohpdpolmibjklfgkbi) first.
+
+1. Run odoo-bin first. Double-click to make mode asset debugging
+![Modif 5](https://github.com/odoo-ps/pshk-process/blob/master/img/VSCode/vscode_13.png)
+2. Open chrome debug (F12 Key). Go to Sources and find the javascript file using (Ctrl+P)
+![Modif 5](https://github.com/odoo-ps/pshk-process/blob/master/img/VSCode/vscode_14.png)
+3. Put breakpoint inside your javascript file.
+![Modif 5](https://github.com/odoo-ps/pshk-process/blob/master/img/VSCode/vscode_15.png)
