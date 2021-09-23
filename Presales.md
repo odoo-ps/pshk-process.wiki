@@ -1,7 +1,7 @@
 # When to create/answer a Presales ticket (New VS Existing customer) 
 
 You can distinguish in the next Cheatsheet the different cases that may apply regarding customer situation:
-![c7a42b82af09e6f20c7804f255484ca8.png](:/e81b8c3a4dd34cb0b2a515d6e4bc9987)
+![](https://github.com/odoo-ps/pshk-process/blob/master/img/presales_1.png)
 
 For new customers: Access to presales to estimate a feature they need. The sales person needs to create the presales ticket once the qualification is complete.
 
