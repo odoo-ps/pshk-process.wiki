@@ -10,4 +10,4 @@
 
 # SH Upgrade
 * Everything is explained here: https://upgrade.odoo.com/upload
-* When your customer posts a ticket if we handle the maintenance of custom code we will be notified and handle it.
+* When your customer posts a ticket if we manage the maintenance of custom code we will be notified and handle it.
