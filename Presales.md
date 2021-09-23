@@ -52,7 +52,7 @@ When it comes to 3rd party apps, 2 things can be done on our side depending on t
 Please note that it’s not enough to link the 3rd party app. We need to understand exactly what they need in this 3rd party app so we can probably reduce the number of LoC of the 3rd party app if everything is not necessary. The goal is to avoid downloading a 2000 LoCs app (and make the customer pay maintenance for 2000LoC !) for 200 useful LoC covering completely the customer’s business needs.
 You can find the information about the number of the LoC of the modules in the Odoo App Store directly.
 Example: 
-![0c3c0844010fe0abe90fe4ea840005b3.png](:/9685ea3358c34cad890143d8b3ca625e)
+![](https://github.com/odoo-ps/pshk-process/blob/master/img/presales_2.png)
 
 - If the customer is ready to pay for the code review and maintenance
 	- We can host the 3rd party app on our Odoo SH repository. 
