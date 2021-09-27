@@ -14,7 +14,9 @@ You can try the exercises part 1 and 2.
 Try to work on all these things on your own first before asking help from your peer as it will help you grow faster.
 
 ### At the end of your training you might want to have a look at those ressources: 
-https://www.youtube.com/watch?v=wpgtL02kPP4&t=357s
+* Security
+    * [Security: Odoo Code Hardening](https://www.youtube.com/watch?v=wpgtL02kPP4&t=357s)
+
 
 --- 
 
