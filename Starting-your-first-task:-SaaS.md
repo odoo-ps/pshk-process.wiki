@@ -66,6 +66,12 @@ After fetching, you will be directed to the database name (usually labelled with
 
 ## 6. Development  + Testing
 
+For local development, you want to test your development by "deploying" it to the db. By doing
+```
+/path/to/odoo-bin deploy {module_name} --db {local_db_name}
+```
+
+
 There are people who like to do multi-commits during development to keep track of what he did on each section (as well as being to revert commits from one to another).
 
 In Odoo PS, we like to limit commit to 1 per task so that it's easier to track module and its commits and branches. So for people who like to develop with multi commit, here is what you might want to do:
