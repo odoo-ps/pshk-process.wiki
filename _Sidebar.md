@@ -40,6 +40,7 @@
         <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Debugging">5. Debugging</a></li>
         <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Starting-your-first-task:-SaaS">6. Starting Your First Task: Saas</a></li>
         <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Starting-Your-First-Task:-SH">7. Starting Your First Task: SH</a></li>
+        <li><a href="https://github.com/odoo-ps/pshk-process/wiki/FAQ">FAQ</a></li>
     </ul>
 
 </ul>
