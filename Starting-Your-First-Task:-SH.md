@@ -105,4 +105,6 @@ odoosh-restart
 ```
 Let the FC know it should be ready for testing on that particular staging branch.
 
+## 7. Pushing to Production
+After functional testing and client validation, when code is good to merge, you can do the same thing like you did for **testing (staging)**. Drag and drop your branch to production branch, rebase and merge, and install. 
 
