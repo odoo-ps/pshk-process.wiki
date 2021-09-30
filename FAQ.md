@@ -18,9 +18,8 @@ All objects have an External ID.
 Especially in Saas, very often you will be asked for external ID of something (models, fields, views, etc.)
 
 Works if it is included in Standard Odoo (not through studio):
-Model: `{module}.model_{model_name}`
-Fields: `{module}.fields_{model_name}__{field_name}
-`
+Model: `{module}.model_{model_name}`  
+Fields: `{module}.fields_{model_name}__{field_name}`  
 Views: *Need to activate debug mode first*
 ![faq_1](https://github.com/odoo-ps/pshk-process/blob/master/img/faq/faq_1.png) 
 ![faq_2](https://github.com/odoo-ps/pshk-process/blob/master/img/faq/faq_2.png) 
