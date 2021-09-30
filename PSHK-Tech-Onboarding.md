@@ -14,6 +14,7 @@ In any case let's get you acquainted with some of your mates that will help you 
 **Crewmate 1**: *TAU*  
 **Crewmate 2**: *TONG*  
 **Passenger**: *NNI*  
+**Imposter**: *HOYU*
 
 Here some steps to take first before handling your first tasks:
 1. [Odoo Installation](https://github.com/odoo-ps/pshk-process/wiki/Odoo-Installation)
