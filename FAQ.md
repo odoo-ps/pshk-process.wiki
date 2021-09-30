@@ -7,7 +7,14 @@ Here are some useful tips and questions that often come up. I will include tags 
 
 DO MORE TASKS!
 
-## 
+## How to Check If Your Module Works
+**EVERY** record in a module is a stored data. You can pretty much search anything.
+![faq_9](https://github.com/odoo-ps/pshk-process/blob/master/img/faq/faq_9.png) 
+![faq_10](https://github.com/odoo-ps/pshk-process/blob/master/img/faq/faq_10.png) 
+![faq_11](https://github.com/odoo-ps/pshk-process/blob/master/img/faq/faq_11.png) 
+![faq_12](https://github.com/odoo-ps/pshk-process/blob/master/img/faq/faq_12.png)
+
+Go to dashboard and put in the type of data you're looking for
 
 
 ##  How do I Get External ID?
