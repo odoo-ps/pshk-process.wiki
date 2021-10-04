@@ -31,11 +31,9 @@ Views: *Need to activate debug mode first*
 ![faq_1](https://github.com/odoo-ps/pshk-process/blob/master/img/faq/faq_1.png) 
 ![faq_2](https://github.com/odoo-ps/pshk-process/blob/master/img/faq/faq_2.png) 
 
-If you are running it on web, you can get external ID of anything by:
-Go to tree view of certain record (type models, views, etc. on the Odoo Dashboard), select it and export as csv.
+If you are running it on web, you can get external ID of anything by viewing the metadata of the particular record
 
-![faq_3](https://github.com/odoo-ps/pshk-process/blob/master/img/faq/faq_3.png) 
-![faq_4](https://github.com/odoo-ps/pshk-process/blob/master/img/faq/faq_4.png) 
+![faq_13](https://github.com/odoo-ps/pshk-process/blob/master/img/faq/faq_13.png) 
 
 ## What is the Running Code Behind the Flow?
 `#debug` `#flow` `#code` `#vscode` 
