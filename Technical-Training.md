@@ -15,8 +15,9 @@ Try to work on all these things on your own first before asking help from your p
 
 ### At the end of your training you might want to have a look at those ressources: 
 * Security
-    * [Code Hardening](https://www.youtube.com/watch?v=wpgtL02kPP4&t=357s)
-
+    * [Code Hardening](https://www.youtube.com/watch?v=wpgtL02kPP4)
+* Performance
+    * [Performance issue](https://www.youtube.com/watch?v=5jT5eoCZH6U)
 
 --- 
 
