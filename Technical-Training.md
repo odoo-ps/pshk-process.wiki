@@ -17,7 +17,7 @@ Try to work on all these things on your own first before asking help from your p
 * Security
     * [Code Hardening](https://www.youtube.com/watch?v=wpgtL02kPP4)
 * Performance
-    * [Performance issue](https://www.youtube.com/watch?v=5jT5eoCZH6U)
+    * [Performance Issue](https://www.youtube.com/watch?v=5jT5eoCZH6U)
 
 --- 
 
