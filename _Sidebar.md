@@ -8,6 +8,9 @@
     <ul style="list-style-type: square">
         <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Presales">Presales</a></li>
     </ul>
+    <ul style="list-style-type: square">
+        <li><a href="https://github.com/odoo-ps/pshk-process/wiki/What-counts-as-LOC">What counts as LOC</a></li>
+    </ul>
     <li>Partner Process</a></li>
     <ul style="list-style-type: square">
         <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Technical-training-requests">Training Request</a></li>
