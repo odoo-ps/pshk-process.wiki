@@ -30,6 +30,14 @@ deactivate # deactivate virtual env
 
 Create a Github account specific for odoo with username: <trigram/quadgram>-odoo.  
 
+### Github 2FA
+In order to secure your Github login from multiple devices, it's recommended to use the 2 Factor Authentication.  
+
+1. Install "Microsoft Authenticator" on your smart phone.  
+2. On the bottom of the [page](https://github.com/settings/security) you can find the button to enable it.  
+3. Proceed with the steps instructed from your github
+4. Don't forget to save the github-recovery-codes.txt on a discrete folder locally on your computer.
+
 ---
 
 ## Installing Odoo
