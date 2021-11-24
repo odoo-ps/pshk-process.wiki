@@ -4,11 +4,11 @@
   - ES Lint (extensions)
 - Node
   - eslint
-    - `npm -i -g eslint`
+    - `npm install -g eslint`
   - @babel/core
-    - `npm -i -g @babel/core`
+    - `npm install -g @babel/core`
   - @babel/eslinter-parser
-    - `npm -i -g @babel/eslinter-parser`
+    - `npm install -g @babel/eslinter-parser`
 
 ### .bashrc
 
