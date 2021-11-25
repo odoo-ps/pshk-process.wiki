@@ -1,6 +1,6 @@
 # By default propose the training provided by India
 
-https://www.odoo.com/event/odoo-technical-training-in-august-2021-3010/register
+https://www.odoo.com/event?search=Odoo+Technical+Training
 
 # Free alternative (with pack if help needed)
 
