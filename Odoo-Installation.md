@@ -48,7 +48,7 @@ Odoo repository is split into 2 parts, which are community and enterprise. Commu
 
 Since enterprise version is a private repository, you can ask **JOK** to add your github for private repository access.
 
-You can refer to the installation [here](https://www.odoo.com/documentation/14.0/administration/install/install.html#id7)
+You can refer to the installation [here](https://www.odoo.com/documentation/14.0/developer/howtos/rdtraining/02_setup.html)
 
 
 [Community](https://github.com/odoo/odoo)  
