@@ -1,7 +1,7 @@
 # Installation
 
 ##  Virtual Environment
-Before starting with installation, we want to isolate the environment when running some programs (because we have a few). We use virtual environment to do that.  
+Before starting with installation, we want to isolate the environment when running some programs (because we have a few). Different programs will have different dependencies and if we try to combine all into one, there will be dependency problem causing issues when running the program.  
 
 ```shell
 pip3 install virtualenv # install venv
