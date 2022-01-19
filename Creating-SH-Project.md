@@ -7,10 +7,9 @@
 # Step by Step
 
 ![sh1](https://github.com/odoo-ps/pshk-process/blob/master/img/SH_Project/sh_1.png)  
-Go to Odoo.sh and Create New Project
+Go to Odoo.sh, Create New Project and fill in the details as the picture. **PLEASE NOTE THAT THE REPOSITORY SHOULD BE UNDER odoo-ps NOT YOUR OWN REPOSITORIES**
 
-![sh2](https://github.com/odoo-ps/pshk-process/blob/master/img/SH_Project/sh_2.png)  
-Adjust the details as specified  
+
 
 ![sh3](https://github.com/odoo-ps/pshk-process/blob/master/img/SH_Project/sh_3.png)
 Once the main branch is finished built, drag it to the Production section. 
