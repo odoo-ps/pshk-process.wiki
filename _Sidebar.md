@@ -37,17 +37,7 @@
         <li><a href="https://github.com/odoo-ps/pshk-process/wiki/12.-Help-&-Training">12. Help & Training</a></li>
     </ul>
     <li><a href="https://github.com/odoo-ps/pshk-process/wiki/PSHK-Tech-Onboarding">HK Tech Onboarding</a></li>
-    <ul style="list-style-type: square">
-        <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Odoo-Installation">1. Installation</a></li>
-        <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Functional-Training">2. Functional Training</a></li>
-        <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Technical-Training">3. Technical Training</a></li>
-        <li><a href="https://github.com/odoo-ps/pshk-process/wiki/PS-Tools">4. PS Tools</a></li>
-        <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Debugging">5. Debugging</a></li>
-        <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Starting-your-first-task:-SaaS">6. Starting Your First Task: Saas</a></li>
-        <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Starting-Your-First-Task:-SH">7. Starting Your First Task: SH</a></li>
-        <li><a href="https://github.com/odoo-ps/pshk-process/wiki/FAQ">FAQ</a></li>
-        <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Git-Crash-Course">Git Crash Course</a></li>
-    </ul>
+
 </ul>
 
 # Functional team (WNO)
