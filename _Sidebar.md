@@ -1,4 +1,4 @@
-# Directory
+# Technical team (FJA)
 
 <ul style="list-style: none">
     <li>General Process</a></li>
@@ -48,5 +48,6 @@
         <li><a href="https://github.com/odoo-ps/pshk-process/wiki/FAQ">FAQ</a></li>
         <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Git-Crash-Course">Git Crash Course</a></li>
     </ul>
-
 </ul>
+
+# Functional team (WNO)
