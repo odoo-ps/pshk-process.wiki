@@ -21,4 +21,9 @@ Here some steps to take first before handling your first tasks:
 2. [Functional Training](https://github.com/odoo-ps/pshk-process/wiki/Functional-Training)
 3. [Technical Training](https://github.com/odoo-ps/pshk-process/wiki/Technical-Training)
 4. [Odoo PS Tools to Install](https://github.com/odoo-ps/pshk-process/wiki/PS-Tools)
+5. [Debugging](https://github.com/odoo-ps/pshk-process/wiki/Debugging)
+6. [Saas Task](https://github.com/odoo-ps/pshk-process/wiki/Starting-your-first-task:-SaaS)
+7. [SH Task](https://github.com/odoo-ps/pshk-process/wiki/Starting-Your-First-Task:-SH)
+8. [FAQ](https://github.com/odoo-ps/pshk-process/wiki/FAQ)
+9. [Git Crash Course](https://github.com/odoo-ps/pshk-process/wiki/Git-Crash-Course)
  
