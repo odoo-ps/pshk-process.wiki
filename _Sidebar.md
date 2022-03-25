@@ -7,7 +7,7 @@
 [Training Request](Technical-training-requests) <br/>
 
 ###### Technical Process
-[PSHK-Tech-Onboarding](HK Tech Onboarding) <br/>
+[HK Tech Onboarding](PSHK-Tech-Onboarding <br/>
 [Pre Commit Setup](Pre-Commit-Setup) <br/>
 [Visual Code Setup](Visual-Code-Setup) <br/>
 [Creating New SH Project](Creating-SH-Project) <br/>
