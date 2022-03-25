@@ -21,7 +21,7 @@
         <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Visual-Code-Setup">Visual Code Setup</a></li>
         <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Creating-SH-Project">Creating New SH Project</a></li>
     </ul>
-    <li><a href="https://github.com/odoo-ps/pshk-process/wiki">Saas Customization</a></li>
+    <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Saas-Customization">Saas Customization</a></li>
     <ul style="list-style-type: square">
         <li><a href="https://github.com/odoo-ps/pshk-process/wiki/1.-New">1. New</a></li>
         <li><a href="https://github.com/odoo-ps/pshk-process/wiki/2.-Analysis">2. Analysis</a></li>
