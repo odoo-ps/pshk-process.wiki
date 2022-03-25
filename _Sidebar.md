@@ -1,27 +1,13 @@
 # Technical team (FJA)
 
-
+##### General Process
 [General Rules](General-Rules) <br/>
 [Presales](Presales) <br/>
+[What counts as LOC](What-counts-as-LOC) <br/>
+[Training Request](Technical-training-requests) <br/>
 [Presales](Presales) <br/>
 [Presales](Presales) <br/>
-[Presales](Presales) <br/>
-[Presales](Presales) <br/>
-<ul style="list-style: none">
-    <li>General Process</a></li>
-    <ul style="list-style-type: square">
-        <li><a href="https://github.com/odoo-ps/pshk-process/wiki/General-Rules">General</a></li>
-    </ul>
-    <ul style="list-style-type: square">
-        <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Presales">Presales</a></li>
-    </ul>
-    <ul style="list-style-type: square">
-        <li><a href="https://github.com/odoo-ps/pshk-process/wiki/What-counts-as-LOC">What counts as LOC</a></li>
-    </ul>
-    <li>Partner Process</a></li>
-    <ul style="list-style-type: square">
-        <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Technical-training-requests">Training Request</a></li>
-    </ul>
+<ul style="list-style: none">    
     <li>Technical Process</a></li>
     <ul style="list-style-type: square">
         <li><a href="https://github.com/odoo-ps/pshk-process/wiki/Pre-Commit-Setup">Pre Commit Setup</a></li>
