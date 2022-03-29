@@ -140,3 +140,6 @@ You can do the upgrade in 2 ways, manually or by auto/
 For the manual one (which is to wait until you drag and drop from dev to staging branch):  
 `odev sh upgrade-wait --upgrade-repo-path /home/odoo/Github/upgrade --psbe-upgrade-repo-path /home/odoo/Github/psbe-custom-upgrade repository_name test_branch_name`
 
+For the upgrade-manual which is to actually like running some command directly on OdooSH shell:
+
+`odev sh upgrade-manual --upgrade-repo-path /home/odoo/Github/upgrade --psbe-upgrade-repo-path /home/odoo/Github/psbe-custom-upgrade repository_name branch_name -i module_name`
