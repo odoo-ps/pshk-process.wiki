@@ -129,3 +129,14 @@ Or you would notice that the log will show migration is running
 ![migration_3](https://github.com/odoo-ps/pshk-process/blob/master/img/migration/migration_3.png)
 
 
+## SH Upgrade
+Technically, what you have done when you do testing on local upgrading, you should be able to do the same on Odoo SH during upgrade. The difference in Odoo SH is that, the upgrade directory is not found on the SH server. In order to do that, we will need a tool to temporarily put upgrade directory on the server and run upgrade.
+
+And that tool is the [odev](https://github.com/odoo-ps/psbe-ps-tech-tools/tree/odev).  
+Additional to clone: [psbe-custom-upgrade](https://github.com/odoo-ps/psbe-custom-upgrade)
+
+You can do the upgrade in 2 ways, manually or by auto/
+
+For the manual one (which is to wait until you drag and drop from dev to staging branch):  
+`odev sh upgrade-wait --upgrade-repo-path /home/odoo/Github/upgrade --psbe-upgrade-repo-path /home/odoo/Github/psbe-custom-upgrade repository_name test_branch_name`
+
