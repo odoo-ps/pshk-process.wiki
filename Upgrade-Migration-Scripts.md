@@ -40,5 +40,5 @@ For example:
 - When you run script for view change for x_studio_data to data_content, it will replace across all views, that means x_studio_data_lines will be converted to => data_content_lines
 - Later on there will be error saying the field name data_content_lines don't exist
 
-Please make sure that you understand everything before you change anything as these scripts are directly impacting the database (bypassing the framework)
+Please make sure that you understand everything before you change anything as these scripts are directly impacting the database (bypassing the framework, so checking/validation is done on database only).
 
