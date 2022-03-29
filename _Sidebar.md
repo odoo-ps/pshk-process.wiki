@@ -11,6 +11,7 @@
 [Pre Commit Setup](Pre-Commit-Setup) <br/>
 [Visual Code Setup](Visual-Code-Setup) <br/>
 [Creating New SH Project](Creating-SH-Project) <br/>
+[Upgrade/Migration Scripts (Technical)](Upgrade-Migration-Scripts)
 
 ###### Development
 [Saas Customization](Saas-Customization) <br/>
