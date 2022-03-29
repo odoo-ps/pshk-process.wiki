@@ -41,4 +41,91 @@ For example:
 - Later on there will be error saying the field name data_content_lines don't exist
 
 Please make sure that you understand everything before you change anything as these scripts are directly impacting the database (bypassing the framework, so checking/validation is done on database only).
+# Upgrade/Migration
+
+## Script Writing
+As mentioned in the beginning, upgrade/migration is implicitly a database operation. The format of migration file begins like such:
+
+```python
+from odoo import SUPERUSER_ID, api
+from odoo.upgrade import util
+
+
+def migrate(cr, version):
+    env = api.Environment(cr, SUPERUSER_ID, {})
+    cr.execute("SELECT latest_version FROM ir_module_module WHERE name='base'")
+    util.ENVIRON["__base_version"] = util.parse_version(cr.fetchone()[0])
+
+```
+
+Some useful methods:
+- `remove_module(cr, module)`: removing module, usually put on post-migrate
+- `rename_xmlid(cr, old_xmlid, new_xmlid)`: Renaming xmlid of specific record, used in conjunction with renaming studio fields
+- `rename_field(cr, model, old_field_name, new_field_name)`: renaming the field name, usually when transitioning from Saas to Odoo SH, where custom fields are started with x_, and removing x_ on SH.
+
+Any other operations, we can usually make do with database manipulation:
+```python
+env.cr.execute(
+"""
+
+""")
+```
+
+## Local Upgrade
+Pre-requisites; upgrade script requires use of python file, hence, only doable on an SH database. 
+
+Requirements:
+- Clone [upgrade repository](https://github.com/odoo/upgrade)
+
+Migration scripts are module/app based, which means the whole migration directory is created under the module.
+
+Module tends to be structured this way whe migration is :
+```
+module_name/
+|__ models/  # just some models
+|__ views/  # just some views
+|__ __init__.py
+|__ __manifest__.py
+|__ migrations/
+   |__ version_number/  # i.e. 14.0.1.0.0
+      |__ migration_file.py  # will be explained later 
+
+```
+
+There can be multiple migration_file and each file can either be a **pre** or **post** migrate.
+
+- **pre**migrate files are: written as `pre-~migrate.py`, they are executed before the module installation
+- **post**migrate files are written as `post-~migrate.py`, and they are executed after the module installation
+
+## Concept
+When running upgrade/migration, it will only be triggered when odoo notices there's an increase in the version (defined on the manifest) of the module. Therefore when running a migration script for a module, you would need to have the module 'fake-installed'/'downgraded' first.
+
+The *version_number* you have to include in the directory dictates which particular migration will be run depending on the version. If in my manifest I put version: 14.0.1.0.0, that means, if the module is upgraded to 14.0.1.0.0, then it will look for directory: 14.0.1.0.0 under migrations/ directory of the module and run the valid script files.
+
+### Fake-install
+You can run the folllowing sql statement on the db:
+```sql
+INSERT INTO ir_module_module (name, state, latest_version) VALUES ('module_name', 'to upgrade', '0.1.0.1');
+```
+Which will make sure module is recognized
+
+### Fake-upgrade
+Run the following sql statement on the db:
+```sql
+udpate ir_module_module set latest_version='0.1.0.1' where name='module_name';
+```
+
+## Running upgrade (locally)
+Once all scripts and everything is set up, run the following odoo-bin command: 
+```shell
+odoo-bin --addons-path=..... -d db --upgrade-path=""/path/to/upgrade/migrations" -u module_name
+```
+
+To test whether the upgrade is actually executed, you can put a debugger on the line under migrate() method, 
+
+![migration_2](https://github.com/odoo-ps/pshk-process/blob/master/img/migration/migration_2.png)
+
+Or you would notice that the log will show migration is running
+![migration_3](https://github.com/odoo-ps/pshk-process/blob/master/img/migration/migration_3.png)
+
 
