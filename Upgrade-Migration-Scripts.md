@@ -62,6 +62,7 @@ Some useful methods:
 - `remove_module(cr, module)`: removing module, usually put on post-migrate
 - `rename_xmlid(cr, old_xmlid, new_xmlid)`: Renaming xmlid of specific record, used in conjunction with renaming studio fields
 - `rename_field(cr, model, old_field_name, new_field_name)`: renaming the field name, usually when transitioning from Saas to Odoo SH, where custom fields are started with x_, and removing x_ on SH.
+- `rename_model(cr, old_model_name, new_model_name`: Renaming module name, usually when moving studio model to an existing model. When moving, might need to also change the state from custom to base.
 
 Any other operations, we can usually make do with database manipulation:
 ```python
