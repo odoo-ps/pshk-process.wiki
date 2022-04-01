@@ -57,17 +57,19 @@ When a new Pack is sold for an existing project, it still needs to be paid befor
 If the Pack is sold for an existing project, the same person will be assigned to the project. 
 Regarding the task, you can remove the hours of the new Pack and manually input them on the previous Pack. You need to modify the hours on the tasks titles and then move the new Pack (with 0 hour) in the column “Upsell Done”. 
 
-
+![Picture 1](https://user-images.githubusercontent.com/102710207/161231590-8ad471aa-053e-4363-8385-92946442d7e0.png)
 
 This way, we’ll be able to do a complete follow-up on the Pack from only one task. This way of working greatly simplifies the different developments when we face larger projects, allowing us to centralize everything on the same project. 
 
 Please make sure to log a note on the previous Pack such as : “Hours transferred to this pack: “link”. 
 Same goes for the main Pack, log a note saying: “Hours transferred from: “link”
 
-Example:
-
+Example: 
+![Picture 2](https://user-images.githubusercontent.com/102710207/161231584-664bc32f-71a8-4778-a9f3-3c257d8e0e74.png)
 
 On the main Pack and
+
+![Picture 3](https://user-images.githubusercontent.com/102710207/161231583-45aab57a-bb07-4481-a884-aa412baa26bc.png)
 
 
 On the new Pack
@@ -94,6 +96,8 @@ Task Owner (optional): If managed in PM/BA, the PM is the Task Owner and Assigne
 Subscription (Extra info tab): Add the subscription of the customer
 
 Example:
+
+![Picture 4](https://user-images.githubusercontent.com/102710207/161231568-3259db32-57ad-458c-8173-d15eb8601a81.png)
 
 ### Kickoff and Qualification
 Kickoff phase of the project. The project will stay in this phase as long as we’re still in the kickoff phase. The kickoff phase is considered over once you have all the necessary information about the project and that you feel ready to start the implementation.
