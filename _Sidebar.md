@@ -34,3 +34,8 @@
 ###### PM/BA Approach
 [PM/BA Approach](PM/BA Approach) <br/>
 
+###### Project Guidelines
+###### Presales Ticket
+###### Odoo Upgrade(V15 edition)
+###### Payment Credentials for Testing
+
