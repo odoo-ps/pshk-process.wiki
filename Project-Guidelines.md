@@ -11,7 +11,7 @@ Name of the projects in the Pipe: Keep a clean name such as : Customer X (XXXh)
 The guidelines regarding the centralization of the hours will be applied for the new Packs sold but you can put in place all the other guidelines starting now (renaming the projects, keep the Sales updated for any important information, put the PM/BA in the project).
 You can also make sure that each of your projects are in the correct stages and that your Pipe is clean.
 
-## QuickStart 
+# QuickStart 
 ### New project
 **Name of the project**
 
@@ -35,7 +35,7 @@ During the project life, all relevant information should be logged on the projec
 Working like this is helping all the stakeholders of the project allowing us to work all in the same way and have the same speech towards the customer.
 Those conversations can be informal but the outcome needs to appear somewhere on the task in Odoo, it allows us to have a complete overview of what is happening for this project and understand directly the potential issues we faced on the project.
 
-For BAs
+### For BAs
 Keep the Sales aware of the hours remaining on the Pack when reaching certain milestones (75% remaining on the Pack, 50%, …)
 Informing the Salesperson when a certain phase of the project has been pushed in production
 Potential application the customer would like to add to his subscription regarding their workflow
@@ -43,7 +43,7 @@ Customer’s complaints about the scope, implementation, Methodology, Timesheets
 If you have a demand for a development to be made on the project. The Sales will then be able to explain what is the commercial impact of this (use of Odoo SH, maintenance fees, etc.)
 If the customer requires a migration or plans to upgrade his database in the near future
 
-For Sales
+### For Sales
 When the customer is complaining about the Methodology, timesheets, BA’s work. Those information allow us to modify our way to approach the project if needed and make sure the implementation is still successful
 Every information regarding a change of platform (SaaS to SH or to on-premise for example)
 Commercial discussions potentially impacting the project’s life
@@ -52,7 +52,7 @@ If the customer requires a migration or plans to upgrade his database in the nea
 
 Following those guidelines will make sure we can coordinate internally before announcing anything to the customer and will allow us to be more reactive if anything goes wrong in our discussions with our clients.
 
-New Pack (Upsell)
+## New Pack (Upsell)
 When a new Pack is sold for an existing project, it still needs to be paid before we can start working on it. If we went negative for some reason on the previous Pack (not without your manager’s consent), you’ll need to transfer the negative hours from the previous Pack to the new one.
 If the Pack is sold for an existing project, the same person will be assigned to the project. 
 Regarding the task, you can remove the hours of the new Pack and manually input them on the previous Pack. You need to modify the hours on the tasks titles and then move the new Pack (with 0 hour) in the column “Upsell Done”. 
@@ -72,7 +72,7 @@ On the main Pack and
 
 On the new Pack
 
-Project handover
+## Project handover
 
 In general; we should try to avoid as much as possible to handover our projects. Project handover will always result in a loss of information about the project which is usually cumbersome both for the new consultant assigned and the customer. Handover is generally the least preferable solution for us but it’s sometimes necessary.
 
@@ -82,20 +82,20 @@ Handover time should also be reduced as it’s mostly based on the project’s d
 
 For the consultant that needs to hand their projects over, this template needs to be filled with all the relevant projects’ information. 
 
-QS Pipe
-Stages
-Unassigned
+# QS Pipe
+## Stages
+### Unassigned
 Stage where a task is created when the Sales Order is validated by the customer. Project waiting for a review of the functional description. Only projects that are marked as “Paid and project handover filled in” (green button) are reviewed and assigned
-Assigned
+### Assigned
 Project assigned to a Business Analyst. This column makes the green button disappear automatically. The project will be ready to go to the next column once the handover is done with the Sales and that the Kickoff email is sent.
 Make sure the following information is correctly set:
 Reviewer: Salesperson of the subscription
 Task Owner (optional): If managed in PM/BA, the PM is the Task Owner and Assigned to the task and the BA is assigned to the task.
 Subscription (Extra info tab): Add the subscription of the customer
 
-Example: 
+Example: ![](https://docs.google.com/document/d/1UGOkVQTwRjV941KAxm56XB0GmwgkKYr895QmghCAaDw/edit#heading=h.g928wplbwxgc)
 
-Kickoff and Qualification
+### Kickoff and Qualification
 Kickoff phase of the project. The project will stay in this phase as long as we’re still in the kickoff phase. The kickoff phase is considered over once you have all the necessary information about the project and that you feel ready to start the implementation.
 The purpose of the kickoff is to:
 Get to know each other with your customer
@@ -103,9 +103,11 @@ Remind them of our Methodology
 Communicate the role and responsibilities of each stakeholder
 Confirm the feasibility of the project
 Come up with an implementation plan to reach a common goal defined with the customer
-Configuration
+
+### Configuration
 The Configuration phase is when nothing is yet in production on the project and that we’re still configuring the database. Configuring the database means working on data import / testing / customizations / general Odoo configuration before going live with the system. The project should stay as little as possible in this phase as the goal is to put them in production as soon as possible with a first phase. Keep in mind that the main priority is delivering the project on time and on budget and if your customer comes up with new requests, this will directly impact the deadline of the initial plan.
-Production
+
+### Production
 This column is used once a project has a part of the scope used in production on the customer’s side. If we have identified 5 phases on the project during the kickoff, the project will be in this column once the first phase is used in production.
 Keep in mind that the first modules in production should be the ones that are bringing the most value to the customer (they want to replace their Inventory or manage their Sales first for example).
 
@@ -127,27 +129,30 @@ Schedule a few meetings in the go-live week with your customer to do a follow-up
 Make it count ! Go-live is a very important part of the project and make it understand to the customer that you just reached a great milestone in the project
 Don’t plan a go-live if you cannot do a proper follow-up (end of the week if the customer works during weekends, before your holidays)
 Don’t start a new phase before stabilizing the phase you just put live with the customer
-In Support
+
+### In Support
 This column is used for projects that have all their phases implemented. Once the project is in production, the customer’s main point of contact should be the Support Team. 
 The BA can still be involved in the project if the customer needs to extend the initial scope of the project, if their questions require the expertise you gained during the project or if they want a new development for example. 
 Keep in mind that your job mainly consists in implementing projects and not doing endless support for your customers. We have a dedicated team that is handling the Support and projects fully implemented rarely require an urgent intervention.
 
 Note: If the project is in production and a customer comes back to put a new workflow in production, you can put back the project in the column “In production” and “In Support” once the news workflow is implemented.
-Cancelled
+
+### Cancelled
 Column used for projects that are not in other columns and that we do not need to implement.
 E.g. Error from the Sales in the validation of a project
 
-Upsell Done
+### Upsell Done
 
 When we have a new Pack for an existing customer, we’ll remove all the hours from this new Pack, transfer them to the main Pack and put the new Pack in this column. We shouldn't have any Packs with remaining hours in this column.
-On Hold
+
+### On Hold
 This column contains projects that are not active anymore but that are in the middle of their implementation. We generally consider putting projects in this column after 1-2 months with no answers from the customer.
 Log a note on the Chatter explaining why the project is on hold (customer not responding to emails, doesn’t have time for the project in the foreseeable future, etc.). Also explain in this note the plan to keep this project as active as possible.
 Once the project is “On Hold”, it’s the Sales’ responsibility to relaunch the project as we will not take time on their Success Pack anymore to chase them.
 When the project is on Hold, it’s not considered as a project in your Pipe and it needs to be clear for the customer that we’ll evaluate what are our options in terms of re-assignation depending on the BA’s workload at that moment
 
 Projects “On Hold” in the middle of the implementation are way more likely to churn in the future so avoid having too many projects on Hold and try to reduce the time the project will not be active.
-Churn
+### Churn
 This column is used for projects that have closed their subscription with us. 
 
  
