@@ -1,5 +1,5 @@
 Here are the updated the project guidelines for our projects and how to manage them internally: https://docs.google.com/document/d/1YLYrboPlbeV3089NBBVwIxZ2rukhLpRpknF8WQwShUA/edit?usp=sharing
- 
+
 Here are the major changes that we'll apply starting from now on:
  
 Name of the projects in the Pipe: Keep a clean name such as : Customer X (XXXh)
