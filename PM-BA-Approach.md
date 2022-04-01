@@ -1,7 +1,7 @@
 Add an introduction: most of the QS projects are normally handled by one consultant but sometimes an approach with 2 consultants might be required or might be a good opportunity for the evolution of each of them. 
 Working together is different from what we are used to and this document aims to provide guidelines and answer to the questions you may ask yourself, either if you have the Project Manager (Project Manager) or Business Analysis (BA) role
 
-When should we consider the Project Manager/Business Analyst (PM/BA) approach to implement a project?
+## When should we consider the Project Manager/Business Analyst (PM/BA) approach to implement a project?
 
 When a consultant reaches a certain level of maturity(=BA) and she/he must continue her/his learning process along with more experienced consultants(=PM). 
 Moreover, with the PM/BA approach the BA would feel more confident and has a big opportunity to learn faster,especially if it's one of his first projects. 
