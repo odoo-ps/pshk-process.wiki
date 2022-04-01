@@ -34,6 +34,9 @@
 ###### PM/BA Approach
 [PM BA Approach](PM-BA-Approach) <br/>
 ###### Project Guidelines
+[Project Guidelines](Project-Guidelines) <br/>
 ###### Odoo Upgrade(V15 edition)
+[Odoo Upgrade(V15 edition)](Odoo-Upgrade(V15-edition)) <br/>
 ###### Payment Credentials for Testing
+[Payment Credentials for Testing](Payment-Credentials-for-Testing) <br/>
 
