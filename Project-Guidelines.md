@@ -93,7 +93,7 @@ Reviewer: Salesperson of the subscription
 Task Owner (optional): If managed in PM/BA, the PM is the Task Owner and Assigned to the task and the BA is assigned to the task.
 Subscription (Extra info tab): Add the subscription of the customer
 
-Example: ![](https://docs.google.com/document/d/1UGOkVQTwRjV941KAxm56XB0GmwgkKYr895QmghCAaDw/edit#heading=h.g928wplbwxgc)
+Example:
 
 ### Kickoff and Qualification
 Kickoff phase of the project. The project will stay in this phase as long as we’re still in the kickoff phase. The kickoff phase is considered over once you have all the necessary information about the project and that you feel ready to start the implementation.
