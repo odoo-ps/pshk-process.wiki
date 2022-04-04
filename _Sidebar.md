@@ -31,12 +31,11 @@
 
 # Functional team (WNO)
 
-###### PM/BA Approach
+###### General Process
 [PM BA Approach](PM-BA-Approach) <br/>
-###### Project Guidelines
 [Project Guidelines](Project-Guidelines) <br/>
-###### Odoo Upgrade(V15 edition)
+###### Internal Guidance
 [Odoo Upgrade(V15 edition)](Odoo-Upgrade-(V15-edition)) <br/>
-###### Payment Credentials for Testing
+###### Additional Documentation/ Reference
 [Payment Credentials for Testing](Payment-Credentials-for-Testing) <br/>
 [Test](test) <br/>
