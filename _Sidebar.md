@@ -59,7 +59,7 @@
 [Upgrade Workflow](Odoo-Upgrade-(V15-edition)#upgrade-flow) <br/>
 [Timesheeting for FC](Odoo-Upgrade-(V15-edition)#timesheeting-for-fc) <br/>
 [FAQ Upgrade](Odoo-Upgrade-(V15-edition)#faq-upgrade) <br/>
-[Additional Documentations/References](Odoo-Upgrade-(V15-edition)#additional-documentations/references) <br/>
+[Additional Documentations/References](Odoo-Upgrade-(V15-edition)#additional-documentationsreferences) <br/>
 
 ## [Release Note of Each Version](Release-Note-of-Each-Version) <br/>
 [Timesheet](Release-Note-of-Each-Version#timesheet) <br/>
