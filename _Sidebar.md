@@ -51,8 +51,6 @@
 [On Hold](Project-Guidelines#on-hold) <br/>
 [Churn](Project-Guidelines#churn) <br/>
 
-### [Quick Start](Project-Guidelines#quickstart) <br/>
-
 ## [PM BA Approach](PM-BA-Approach) <br/>
 
 ###### Internal Guidance
@@ -61,6 +59,7 @@
 [Upgrade Workflow](Odoo-Upgrade-(V15-edition)#upgrade-flow) <br/>
 [Timesheeting for FC](Odoo-Upgrade-(V15-edition)#timesheeting-for-fc) <br/>
 [FAQ Upgrade](Odoo-Upgrade-(V15-edition)#faq-upgrade) <br/>
+[Additional Documentations/References](Odoo-Upgrade-(V15-edition)#additional-documentations/references) <br/>
 
 ## [Release Note of Each Version](Release-Note-of-Each-Version) <br/>
 [Timesheet](Release-Note-of-Each-Version#timesheet) <br/>
