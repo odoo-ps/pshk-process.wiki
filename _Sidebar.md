@@ -33,25 +33,47 @@
 
 ###### General Process
 ## [Project Guidelines](Project-Guidelines) <br/>
+### [Quick Start](Project-Guidelines#quickstart) <br/>
+[New Project](Project-Guidelines#new-project) <br/>
+[Project follow-up](Project-Guidelines#project-follow-up) <br/>
+[New Pack (Upsell)](Project-Guidelines#new-pack-(upsell)) <br/>
+[Project handover](Project-Guidelines#project-handover) <br/>
+### [QS Pipe](Project-Guidelines#qs-pipe) <br/>
+#### [Stages](Project-Guidelines#stages) <br/>
+[Unassigned](Project-Guidelines#unassigned) <br/>
+[Assigned](Project-Guidelines#assigned) <br/>
+[Kickoff and Qualification](Project-Guidelines#kickoff-and-qualification) <br/>
+[Configuration](Project-Guidelines#configuration) <br/>
+[Production](Project-Guidelines#production) <br/>
+[In support](Project-Guidelines#in-support) <br/>
+[Cancelled](Project-Guidelines#cancelled) <br/>
+[Upsell Done](Project-Guidelines#upsell-done) <br/>
+[On Hold](Project-Guidelines#on-hold) <br/>
+[Churn](Project-Guidelines#churn) <br/>
+
+### [Quick Start](Project-Guidelines#quickstart) <br/>
+
 ## [PM BA Approach](PM-BA-Approach) <br/>
+
 ###### Internal Guidance
 ## [Odoo Upgrade(V15 edition)](Odoo-Upgrade-(V15-edition)) <br/>
-### [Introduction](Odoo-Upgrade-(V15-edition)#introduction) <br/>
-### [Upgrade Workflow](Odoo-Upgrade-(V15-edition)#upgrade-flow) <br/>
-### [Timesheeting for FC](Odoo-Upgrade-(V15-edition)#timesheeting-for-fc) <br/>
-### [FAQ Upgrade](Odoo-Upgrade-(V15-edition)#faq-upgrade) <br/>
+[Introduction](Odoo-Upgrade-(V15-edition)#introduction) <br/>
+[Upgrade Workflow](Odoo-Upgrade-(V15-edition)#upgrade-flow) <br/>
+[Timesheeting for FC](Odoo-Upgrade-(V15-edition)#timesheeting-for-fc) <br/>
+[FAQ Upgrade](Odoo-Upgrade-(V15-edition)#faq-upgrade) <br/>
 
 ## [Release Note of Each Version](Release-Note-of-Each-Version) <br/>
-### [Timesheet](Release-Note-of-Each-Version#timesheet) <br/>
-### [Assets](Release-Note-of-Each-Version#asstes) <br/>
-### [Journals](Release-Note-of-Each-Version#journals) <br/>
-### [Partner](Release-Note-of-Each-Version#partner) <br/>
-### [Localization](Release-Note-of-Each-Version#localization) <br/>
-### [Employee](Release-Note-of-Each-Version#employee) <br/>
-### [Recruitment](Release-Note-of-Each-Version#recruitment) <br/>
-### [Time off](Release-Note-of-Each-Version#time-off) <br/>
-### [Appointment](Release-Note-of-Each-Version#appointment) <br/>
-### [Sales](Release-Note-of-Each-Version#sales) <br/>
+[Timesheet](Release-Note-of-Each-Version#timesheet) <br/>
+[Assets](Release-Note-of-Each-Version#asstes) <br/>
+[Journals](Release-Note-of-Each-Version#journals) <br/>
+[Partner](Release-Note-of-Each-Version#partner) <br/>
+[Localization](Release-Note-of-Each-Version#localization) <br/>
+[Employee](Release-Note-of-Each-Version#employee) <br/>
+[Recruitment](Release-Note-of-Each-Version#recruitment) <br/>
+[Time off](Release-Note-of-Each-Version#time-off) <br/>
+[Appointment](Release-Note-of-Each-Version#appointment) <br/>
+[Sales](Release-Note-of-Each-Version#sales) <br/>
+
 ###### Additional Documentation/ Reference
 ## [Payment Credentials for Testing](Payment-Credentials-for-Testing) <br/>
 
