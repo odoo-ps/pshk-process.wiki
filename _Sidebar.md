@@ -39,4 +39,5 @@
 ###### Additional Documentation/ Reference
 [Payment Credentials for Testing](Payment-Credentials-for-Testing) <br/>
 [Release Note of Each Version](Release-Note-of-Each-Version) <br/>
+[Timesheet](Release-Note-of-Each-Version#timesheet) <br/>
 
