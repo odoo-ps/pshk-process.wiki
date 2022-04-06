@@ -35,9 +35,23 @@
 ## [Project Guidelines](Project-Guidelines) <br/>
 ## [PM BA Approach](PM-BA-Approach) <br/>
 ###### Internal Guidance
-[Odoo Upgrade(V15 edition)](Odoo-Upgrade-(V15-edition)) <br/>
+## [Odoo Upgrade(V15 edition)](Odoo-Upgrade-(V15-edition)) <br/>
+### [Introduction](Odoo-Upgrade-(V15-edition)#introduction) <br/>
+### [Upgrade Workflow](Odoo-Upgrade-(V15-edition)#upgrade-flow) <br/>
+### [Timesheeting for FC](Odoo-Upgrade-(V15-edition)#timesheeting-for-fc) <br/>
+### [FAQ Upgrade](Odoo-Upgrade-(V15-edition)#faq-upgrade) <br/>
+
 ## [Release Note of Each Version](Release-Note-of-Each-Version) <br/>
 ### [Timesheet](Release-Note-of-Each-Version#timesheet) <br/>
+### [Assets](Release-Note-of-Each-Version#asstes) <br/>
+### [Journals](Release-Note-of-Each-Version#journals) <br/>
+### [Partner](Release-Note-of-Each-Version#partner) <br/>
+### [Localization](Release-Note-of-Each-Version#localization) <br/>
+### [Employee](Release-Note-of-Each-Version#employee) <br/>
+### [Recruitment](Release-Note-of-Each-Version#recruitment) <br/>
+### [Time off](Release-Note-of-Each-Version#time-off) <br/>
+### [Appointment](Release-Note-of-Each-Version#appointment) <br/>
+### [Sales](Release-Note-of-Each-Version#sales) <br/>
 ###### Additional Documentation/ Reference
 ## [Payment Credentials for Testing](Payment-Credentials-for-Testing) <br/>
 
