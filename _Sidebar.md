@@ -36,7 +36,7 @@
 ### [Quick Start](Project-Guidelines#quickstart) <br/>
 [New Project](Project-Guidelines#new-project) <br/>
 [Project follow-up](Project-Guidelines#project-follow-up) <br/>
-[New Pack (Upsell)](Project-Guidelines#new-pack-(upsell)) <br/>
+[New Pack (Upsell)](Project-Guidelines#new-pack-upsell) <br/>
 [Project handover](Project-Guidelines#project-handover) <br/>
 ### [QS Pipe](Project-Guidelines#qs-pipe) <br/>
 #### [Stages](Project-Guidelines#stages) <br/>
