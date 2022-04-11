@@ -74,6 +74,6 @@
 [Sales](Release-Note-of-Each-Version#sales) <br/>
 
 ###### Additional Documentation/ Reference
-## [Payment Credentials for Testing](Payment-Credentials-for-Testing) <br/>
+## [Payment & Delivery Integration Credentials](Payment-&-Delivery-Integration-Credentials) <br/>
 
 
