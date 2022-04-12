@@ -62,16 +62,6 @@
 [Additional Documentations/References](Odoo-Upgrade-(V15-edition)#additional-documentationsreferences) <br/>
 
 ## [Release Note of Each Version](Release-Note-of-Each-Version) <br/>
-[Timesheet](Release-Note-of-Each-Version#timesheet) <br/>
-[Assets](Release-Note-of-Each-Version#asstes) <br/>
-[Journals](Release-Note-of-Each-Version#journals) <br/>
-[Partner](Release-Note-of-Each-Version#partner) <br/>
-[Localization](Release-Note-of-Each-Version#localization) <br/>
-[Employee](Release-Note-of-Each-Version#employee) <br/>
-[Recruitment](Release-Note-of-Each-Version#recruitment) <br/>
-[Time off](Release-Note-of-Each-Version#time-off) <br/>
-[Appointment](Release-Note-of-Each-Version#appointment) <br/>
-[Sales](Release-Note-of-Each-Version#sales) <br/>
 
 ###### Additional Documentation/ Reference
 ## [Payment & Delivery Integration Credentials](Payment-&-Delivery-Integration-Credentials) <br/>
