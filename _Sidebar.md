@@ -33,12 +33,12 @@
 
 ### General Process
 #### [Project Guidelines](Project-Guidelines) <br/>
-##### [Quick Start](Project-Guidelines#quickstart) <br/>
+##### [-Quickstart](Project-Guidelines#quickstart) <br/>
 [--> New Project](Project-Guidelines#new-project) <br/>
 [--> Project follow-up](Project-Guidelines#project-follow-up) <br/>
 [--> New Pack (Upsell)](Project-Guidelines#new-pack-upsell) <br/>
 [--> Project handover](Project-Guidelines#project-handover) <br/>
-##### [QS Pipe](Project-Guidelines#qs-pipe) <br/>
+##### [-QS Pipe](Project-Guidelines#qs-pipe) <br/>
 [--> Unassigned](Project-Guidelines#unassigned) <br/>
 [--> Assigned](Project-Guidelines#assigned) <br/>
 [--> Kickoff and Qualification](Project-Guidelines#kickoff-and-qualification) <br/>
