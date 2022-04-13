@@ -31,10 +31,10 @@
 
 # Functional team (WNO)
 
-###### General Process
-## [Project Guidelines](Project-Guidelines) <br/>
-### [Quick Start](Project-Guidelines#quickstart) <br/>
-[New Project](Project-Guidelines#new-project) <br/>
+### General Process
+### [Project Guidelines](Project-Guidelines) <br/>
+#### [Quick Start](Project-Guidelines#quickstart) <br/>
+[--> New Project](Project-Guidelines#new-project) <br/>
 [Project follow-up](Project-Guidelines#project-follow-up) <br/>
 [New Pack (Upsell)](Project-Guidelines#new-pack-upsell) <br/>
 [Project handover](Project-Guidelines#project-handover) <br/>
@@ -51,9 +51,9 @@
 [On Hold](Project-Guidelines#on-hold) <br/>
 [Churn](Project-Guidelines#churn) <br/>
 
-## [PM BA Approach](PM-BA-Approach) <br/>
+### [PM BA Approach](PM-BA-Approach) <br/>
 
-###### Internal Guidance
+### Internal Guidance
 ## [Odoo Upgrade(V15 edition)](Odoo-Upgrade-(V15-edition)) <br/>
 [Introduction](Odoo-Upgrade-(V15-edition)#introduction) <br/>
 [Upgrade Workflow](Odoo-Upgrade-(V15-edition)#upgrade-flow) <br/>
@@ -63,7 +63,7 @@
 
 ## [Release Note of Each Version](Release-Note-of-Each-Version) <br/>
 
-###### Additional Documentation/ Reference
+### Additional Documentation/ Reference
 ## [Payment & Delivery Integration Credentials](Payment-&-Delivery-Integration-Credentials) <br/>
 
 
