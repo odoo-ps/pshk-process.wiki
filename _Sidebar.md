@@ -32,38 +32,38 @@
 # Functional team (WNO)
 
 ### General Process
-### [Project Guidelines](Project-Guidelines) <br/>
-#### [Quick Start](Project-Guidelines#quickstart) <br/>
+#### [Project Guidelines](Project-Guidelines) <br/>
+##### [Quick Start](Project-Guidelines#quickstart) <br/>
 [--> New Project](Project-Guidelines#new-project) <br/>
-[Project follow-up](Project-Guidelines#project-follow-up) <br/>
-[New Pack (Upsell)](Project-Guidelines#new-pack-upsell) <br/>
-[Project handover](Project-Guidelines#project-handover) <br/>
-### [QS Pipe](Project-Guidelines#qs-pipe) <br/>
-#### [Stages](Project-Guidelines#stages) <br/>
-[Unassigned](Project-Guidelines#unassigned) <br/>
-[Assigned](Project-Guidelines#assigned) <br/>
-[Kickoff and Qualification](Project-Guidelines#kickoff-and-qualification) <br/>
-[Configuration](Project-Guidelines#configuration) <br/>
-[Production](Project-Guidelines#production) <br/>
-[In support](Project-Guidelines#in-support) <br/>
-[Cancelled](Project-Guidelines#cancelled) <br/>
-[Upsell Done](Project-Guidelines#upsell-done) <br/>
-[On Hold](Project-Guidelines#on-hold) <br/>
-[Churn](Project-Guidelines#churn) <br/>
+[--> Project follow-up](Project-Guidelines#project-follow-up) <br/>
+[--> New Pack (Upsell)](Project-Guidelines#new-pack-upsell) <br/>
+[--> Project handover](Project-Guidelines#project-handover) <br/>
+##### [QS Pipe](Project-Guidelines#qs-pipe) <br/>
+[Stages](Project-Guidelines#stages) <br/>
+[--> Unassigned](Project-Guidelines#unassigned) <br/>
+[--> Assigned](Project-Guidelines#assigned) <br/>
+[--> Kickoff and Qualification](Project-Guidelines#kickoff-and-qualification) <br/>
+[--> Configuration](Project-Guidelines#configuration) <br/>
+[--> Production](Project-Guidelines#production) <br/>
+[--> In support](Project-Guidelines#in-support) <br/>
+[--> Cancelled](Project-Guidelines#cancelled) <br/>
+[--> Upsell Done](Project-Guidelines#upsell-done) <br/>
+[--> On Hold](Project-Guidelines#on-hold) <br/>
+[--> Churn](Project-Guidelines#churn) <br/>
 
-### [PM BA Approach](PM-BA-Approach) <br/>
+#### [PM BA Approach](PM-BA-Approach) <br/>
 
 ### Internal Guidance
-## [Odoo Upgrade(V15 edition)](Odoo-Upgrade-(V15-edition)) <br/>
+#### [Odoo Upgrade(V15 edition)](Odoo-Upgrade-(V15-edition)) <br/>
 [Introduction](Odoo-Upgrade-(V15-edition)#introduction) <br/>
 [Upgrade Workflow](Odoo-Upgrade-(V15-edition)#upgrade-flow) <br/>
 [Timesheeting for FC](Odoo-Upgrade-(V15-edition)#timesheeting-for-fc) <br/>
 [FAQ Upgrade](Odoo-Upgrade-(V15-edition)#faq-upgrade) <br/>
 [Additional Documentations/References](Odoo-Upgrade-(V15-edition)#additional-documentationsreferences) <br/>
 
-## [Release Note of Each Version](Release-Note-of-Each-Version) <br/>
+#### [Release Note of Each Version](Release-Note-of-Each-Version) <br/>
 
 ### Additional Documentation/ Reference
-## [Payment & Delivery Integration Credentials](Payment-&-Delivery-Integration-Credentials) <br/>
+#### [Payment & Delivery Integration Credentials](Payment-&-Delivery-Integration-Credentials) <br/>
 
 
