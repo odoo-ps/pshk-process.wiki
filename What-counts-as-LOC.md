@@ -10,6 +10,7 @@ These customization will count as LOC:
 * The actions with python code (1LOC per python code line)
 * The fields with a compute method (1LOC per python code line)
 * The xml reports
+* The website views
 * The Javascript code
 * The CSS/SCSS code
 
