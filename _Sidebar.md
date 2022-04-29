@@ -5,6 +5,7 @@
 [Presales](Presales) <br/>
 [What counts as LOC](What-counts-as-LOC) <br/>
 [Training Request](Technical-training-requests) <br/>
+[Third Party App](Third-Party-Application) <br/>
 
 ###### Technical Process
 [HK Tech Onboarding](PSHK-Tech-Onboarding) <br/>
