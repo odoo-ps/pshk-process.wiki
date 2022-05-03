@@ -16,7 +16,7 @@ For ticket 2, here are the processes involved:
 
 
 1. Install odev tool. Details [here](https://github.com/odoo-ps/psbe-ps-tech-tools/tree/odev).
-2. Create a separate directory or use the new SH repository to store these information
+2. Create a separate directory or use the new SH repository to store these exported modules.
 3. Have a look into the export function of odev `odev export -h`
 4. The General format of the command is: `odev export <URL> --path <output path> --login <one of db user's email (preferably strongest access rights like admin)> --password <trigram/password> --platform sh -m <module1,module2,module3>`
 
