@@ -35,5 +35,6 @@ Once the export is completed, you should check all of the files and make sure th
 - Migration script doesn't include the migration of views outside of the module. If for example, FC or client has used the x_ field on their studio customization, you will need to write more script to migrate those
 
 
-
+After correcting the modules, install all the modules on blank database and then run `odev cloc` method on the database with passing those modules path as argument. 
+Quote the LOC there and estimate the time.
 
