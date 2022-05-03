@@ -13,3 +13,10 @@ Once client has confirmed they want to move from a Saas DB to SH Database, and h
 For ticket 1, you can refer to this [documentation](https://github.com/odoo-ps/pshk-process/wiki/Creating-SH-Project)
 
 For ticket 2, here are the processes involved:
+
+1. Install odev tool. Details [here](https://github.com/odoo-ps/psbe-ps-tech-tools/tree/odev).
+2. Have a look into the export function of odev `odev export -h`
+3. The General format of the command is: `odev export <URL> --path <output path> --login <one of user's email> --password <trigram/password> --platform sh -m <module1,module2,module3>
+
+Might take some time because it will also include *studio_customization*, *__export_module__* automatically but you can ignore these when converting.
+
