@@ -16,9 +16,21 @@ For ticket 2, here are the processes involved:
 
 1. Install odev tool. Details [here](https://github.com/odoo-ps/psbe-ps-tech-tools/tree/odev).
 2. Have a look into the export function of odev `odev export -h`
-3. The General format of the command is: `odev export <URL> --path <output path> --login <one of user's email> --password <trigram/password> --platform sh -m <module1,module2,module3>
+3. The General format of the command is: `odev export <URL> --path <output path> --login <one of db user's email (preferably strongest access rights like admin)> --password <trigram/password> --platform sh -m <module1,module2,module3>`
 
 Might take some time because it will also include `studio_customization`, and `__export_module__` automatically but you can ignore these when converting.
+
+Once the export is completed, you should check all of the files and make sure that they are correct. From my observation, here are some good and bad parts after export. You need to do extra action for the bad parts as they are not accurate enough.
+
+**GOOD**:
+- All exported modules have the correct models and fields already (if you introduce new models and fields)
+- All the field names are converted to SH friendly names (i.e. removing the prepended 'x_' from field names)
+- Initialized a migration script already for this to help you migrate them. Migration scripts include renaming models and fields.
+- Views are automatically updated to using the new field names if used previously
+
+**BAD**:
+- Automated actions are exported incorrectly. It will generate a server action which later on will create a method on one of the models. For this part, you have to look back at the task(requirement), and see how would you do it if it were on SH database. Avoid automated/server action when in SH.
+- Migration script doesn't include the migration of views outside of the module. If for example, FC or client has used the x_ field on their studio customization, you will need to write more script to migrate those
 
 
 
