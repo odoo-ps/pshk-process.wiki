@@ -18,5 +18,8 @@ For ticket 2, here are the processes involved:
 2. Have a look into the export function of odev `odev export -h`
 3. The General format of the command is: `odev export <URL> --path <output path> --login <one of user's email> --password <trigram/password> --platform sh -m <module1,module2,module3>
 
-Might take some time because it will also include *studio_customization*, *__export_module__* automatically but you can ignore these when converting.
+Might take some time because it will also include `studio_customization`, and `__export_module__` automatically but you can ignore these when converting.
+
+
+
 
