@@ -73,7 +73,7 @@ env.cr.execute(
 ```
 
 ## Local Upgrade
-Pre-requisites; upgrade script requires use of python file, hence, only doable on an SH database. 
+Upgrade scripts require python file, hence will only affect SH projects/repostories.
 
 Requirements:
 - Clone [upgrade repository](https://github.com/odoo/upgrade)
