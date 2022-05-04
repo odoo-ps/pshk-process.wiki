@@ -38,3 +38,4 @@ Once the export is completed, you should check all of the files and make sure th
 After correcting the modules (roughly), install all the modules on blank database and then run `odev cloc` method on the database with passing those modules path as argument. Document all changes needed from the Saas module to SH module on the ps-tools.  
 Quote the time and LoC afterwards, make sure you bump up your estimations as there might be uncertainties faced during migration process.
 
+Specify in the Technical Analysis which new fields have to be introduced and put on pre-migrate if these fields have to be migrated from previous fields (through studio or saas module).
