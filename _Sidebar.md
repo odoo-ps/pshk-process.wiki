@@ -61,6 +61,7 @@
 [--> Timesheeting for FC](Odoo-Upgrade-(V15-edition)#timesheeting-for-fc) <br/>
 [--> FAQ Upgrade](Odoo-Upgrade-(V15-edition)#faq-upgrade) <br/>
 [--> Additional Documentations/References](Odoo-Upgrade-(V15-edition)#additional-documentationsreferences) <br/>
+[--> Image Upload](Image-Upload) <br/>
 
 #### [Release Note of Each Version](Release-Note-of-Each-Version) <br/>
 
