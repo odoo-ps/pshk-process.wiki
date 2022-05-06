@@ -13,7 +13,9 @@
     - https://github.com/tfrancoi/odoo_csv_import
 
 - Image Batch Upload by Tech Team
-  - If you want to ask for tech team to help batch uploading image. You could follow the below procedure
+  - If you want to ask for tech team to help batch uploading image. 
+  - Create a task and put it under `Help and Training`
+  - And follow the below procedure to setup the folder for image upload
 
 ## Image Batch Upload by Tech Team 
 
