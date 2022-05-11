@@ -62,6 +62,7 @@
 [--> FAQ Upgrade](Odoo-Upgrade-(V15-edition)#faq-upgrade) <br/>
 [--> Additional Documentations/References](Odoo-Upgrade-(V15-edition)#additional-documentationsreferences) <br/>
 
+#### [3rd Party App & Repository Handling](3rd-Party-App-&-Repository-Handling) <br/>
 #### [Image Batch Upload](Image-Batch-Upload) <br/>
 #### [Release Note of Each Version](Release-Note-of-Each-Version) <br/>
 
