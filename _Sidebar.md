@@ -62,7 +62,7 @@
 [--> FAQ Upgrade](Odoo-Upgrade-(V15-edition)#faq-upgrade) <br/>
 [--> Additional Documentations/References](Odoo-Upgrade-(V15-edition)#additional-documentationsreferences) <br/>
 
-####[Image Batch Upload](Image-Batch-Upload) <br/>
+#### [Image Batch Upload](Image-Batch-Upload) <br/>
 #### [Release Note of Each Version](Release-Note-of-Each-Version) <br/>
 
 ### Additional Documentation/ Reference
