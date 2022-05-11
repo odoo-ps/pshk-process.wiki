@@ -1,7 +1,7 @@
 # Introduction 
 Upgrading allows our clients to take advantage of the latest functionalities and applications. Odoo provides support for the latest 3 versions (V15, V14, V13). This upgrade service is free-of-charge for Enterprise customers only (not including custom codes or 3rd party apps). There is a difference between upgrading and migration. Upgrading refers to the change from one version to another (V10 -> V15) whereas migration refers to the change in hosting type (Saas → SH). 
 
-POC for all-things related to Upgrade → TAU �� �� 
+POC for all-things related to Upgrade → TAU
 
 ## Overview of the Upgrading Process 
 * Request an upgrade for testing purposes
