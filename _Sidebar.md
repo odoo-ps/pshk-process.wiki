@@ -64,7 +64,7 @@
 
 #### [3rd Party App & Repository Handling](3rd-Party-App-&-Repository-Handling) <br/>
 #### [Image Batch Upload](Image-Batch-Upload) <br/>
-#### [Monthly-Target-Calculator](Monthly-Target-Calculator) <br/>
+#### [Monthly Target Calculator](Monthly Target Calculator) <br/>
 #### [Release Note of Each Version](Release-Note-of-Each-Version) <br/>
 
 ### Additional Documentation/ Reference
