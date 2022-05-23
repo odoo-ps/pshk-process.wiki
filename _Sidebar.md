@@ -66,6 +66,7 @@
 #### [Image Batch Upload](Image-Batch-Upload) <br/>
 #### [Monthly Target Calculator](Monthly-Target-Calculator) <br/>
 #### [Release Note of Each Version](Release-Note-of-Each-Version) <br/>
+#### [Localisation](Localisation) <br/>
 
 ### Additional Documentation/ Reference
 #### [Payment & Delivery Integration Credentials](Payment-&-Delivery-Integration-Credentials) <br/>
