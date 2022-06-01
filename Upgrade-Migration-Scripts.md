@@ -144,3 +144,26 @@ For the manual one (which is to wait until you drag and drop from dev to staging
 For the upgrade-manual which is to actually like running some command directly on OdooSH shell:
 
 `odev sh upgrade-manual --upgrade-repo-path /home/odoo/Github/upgrade --psbe-upgrade-repo-path /home/odoo/Github/psbe-custom-upgrade repository_name branch_name -i module_name`
+
+## Util
+There are two util libraries providing the migration helper function.
+1. util
+Github: https://github.com/odoo/upgrade
+Example Usages: rename fields, rename XML ids, remove modules etc.
+```python
+from odoo.upgrade import util
+util.remove_view(cr, xml_id=view)
+```
+2. custom util
+Github: https://github.com/odoo-ps/custom-util (previously was in https://github.com/odoo-ps/psbe-custom-upgrade)
+Example Usages:  rename models and rename fields when you need to change the state of fields to 'base'. Useful when migrating models.
+```python
+from odoo.upgrade import custom_util
+custom_util.custom_rename_model(cr, "x_references", "sale.references")
+    field_rename_pair = [
+        ("x_name", "name"),
+    ]
+
+    for field in field_rename_pair:
+        custom_util.custom_rename_field(cr, "sale.references", field[0], field[1])
+```
