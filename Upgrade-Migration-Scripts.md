@@ -139,11 +139,15 @@ Additional to clone: [custom-util](https://github.com/odoo-ps/custom-util)
 You can do the upgrade in 2 ways, manually or by auto/
 
 For the manual one (which is to wait until you drag and drop from dev to staging branch):  
-`odev sh upgrade-wait --upgrade-repo-path /home/odoo/Github/upgrade --psbe-upgrade-repo-path /home/odoo/Github/custom-util repository_name test_branch_name`
+`odev upgrade-wait --upgrade-repo-path /home/odoo/Github/upgrade --psbe-upgrade-repo-path /home/odoo/Github/custom-util repository_name test_branch_name`
 
 For the upgrade-manual which is to actually like running some command directly on OdooSH shell:
 
-`odev sh upgrade-manual --upgrade-repo-path /home/odoo/Github/upgrade --psbe-upgrade-repo-path /home/odoo/Github/custom-util repository_name branch_name -i module_name`
+`odev upgrade-manual --upgrade-repo-path /home/odoo/Github/upgrade --psbe-upgrade-repo-path /home/odoo/Github/custom-util repository_name branch_name -i module_name`
+
+#Migration in Production
+Use the following command to merge your commit to the production branch and run the util in the migration scripts (be careful no way back!!):
+`odev sh upgrade-merge --upgrade-repo-path /home/odoo/Github/upgrade --psbe-upgrade-repo-path /home/odoo/Github/custom-util repository_name branch_name pull_request_number rebase [-i module_name]`
 
 ## Util
 There are two util libraries providing the migration helper function.
