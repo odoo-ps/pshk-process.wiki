@@ -145,9 +145,11 @@ For the upgrade-manual which is to actually like running some command directly o
 
 `odev upgrade-manual --upgrade-repo-path /home/odoo/Github/upgrade --psbe-upgrade-repo-path /home/odoo/Github/custom-util repository_name branch_name -i module_name`
 
-#Migration in Production
+**Migration in Production:**
+
 Use the following command to merge your commit to the production branch and run the util in the migration scripts (be careful no way back!!):
-`odev sh upgrade-merge --upgrade-repo-path /home/odoo/Github/upgrade --psbe-upgrade-repo-path /home/odoo/Github/custom-util repository_name branch_name pull_request_number rebase [-i module_name]`
+
+`odev upgrade-merge --upgrade-repo-path /home/odoo/Github/upgrade --psbe-upgrade-repo-path /home/odoo/Github/custom-util repository_name branch_name pull_request_number rebase [-i module_name]`
 
 ## Util
 There are two util libraries providing the migration helper function.
@@ -175,3 +177,9 @@ custom_util.custom_rename_model(cr, "x_references", "sale.references")
     for field in field_rename_pair:
         custom_util.custom_rename_field(cr, "sale.references", field[0], field[1])
 ```
+Localhost testing:
+`./odoo/odoo-bin --addons-path=odoo/addons,enterprise,design-themes --upgrade-path=[upgrade util path on your local host if imported],[custom util path on your local host if imported] -d database -u all --stop-after-init`
+
+## Migrating a SAAS module
+Remember to add this when you are migrating the SAAS module (when the module is already inside the SH DB), else the module LOC is still counted as SAAS!!
+`cr.execute("UPDATE ir_module_module SET imported=FALSE WHERE name = 'module_name'")`
