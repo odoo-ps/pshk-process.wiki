@@ -177,7 +177,8 @@ custom_util.custom_rename_model(cr, "x_references", "sale.references")
     for field in field_rename_pair:
         custom_util.custom_rename_field(cr, "sale.references", field[0], field[1])
 ```
-Localhost testing:
+Localhost testing: (fake install the module with migration script first for a new module)
+
 `./odoo/odoo-bin --addons-path=odoo/addons,enterprise,design-themes --upgrade-path=[upgrade util path on your local host if imported],[custom util path on your local host if imported] -d database -u all --stop-after-init`
 
 ## Migrating a SAAS module
