@@ -7,7 +7,9 @@ When is the project used?
 The functional consultant needs to make sure that:
 * The field Parent Task is correctly populated > if the field is empty, the FC needs to search for the parent task in the project [Partner Success HK](https://www.odoo.com/web#menu_id=4720&cids=5&action=333&active_id=738&model=project.task&view_type=kanban) and add it.
 * This should automatically populate the fields Customer and Sale Order Items > if it doesn’t happen, the FC needs to contact the AM responsible for this partner to make sure the relationship is still ongoing and the partner has access to this service.
+
 After this is done, the FC can assign the task to him/herself, move the task to stage Functional, and analyze the request.
+
 The FC should timesheet directly on the task rather than the parent task, to keep better traceability of the time used on the task.
 
 ![](https://github.com/odoo-ps/pshk-process/blob/master/img/partner1.png)
