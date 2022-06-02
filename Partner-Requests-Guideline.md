@@ -15,6 +15,7 @@ The FC should timesheet directly on the task rather than the parent task, to kee
 ![](https://github.com/odoo-ps/pshk-process/blob/master/img/partner1.png)
 
 If the request needs technical work, the FC should move it to stage Technical and unassign him/herself. The FC should assign the TC in charge of partner requests on that day.
+
 You can see who is the TC assigned to Partner Requests by adding this calendar to your google calendar: https://calendar.google.com/calendar/embed?src=c_3vqsjtenjlithem8jjs8bljne8%40group.calendar.google.com&ctz=Asia%2FHong_Kong
 As well as on the Tech dashboard: https://dashboard.soez.be/hk-odoo
 ### 2. Packs with a dedicated functional consultant
