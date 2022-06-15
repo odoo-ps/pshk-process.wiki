@@ -25,6 +25,7 @@ Presales tickets need to cover a very specific question and not various business
 - A new presales in the Pipe needs to have a clear, comprehensive, detailed business need in order for us to analyze it. If you think you don't have enough information, do not hesitate to challenge the Sales and ask them for more information
 - Even in Presales, prioritize workarounds. If you think a feature can be covered in Standard and you're providing a convincing workaround, push that solution to the salesperson.
 - Do the complete follow-up of the presales tickets on which you assigned yourself.
+- Log all information on the presales ticket if there some discussions on Discord or on an external platform
 
 # Different Stages
 ## New
