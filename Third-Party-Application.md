@@ -1,12 +1,9 @@
 # Procedure for Third-Party Application
 
-## Phase 1: Estimation of App Analysis
+## Phase 1: Estimation of App Code Review
 In the first part, TC should try installing on localhost and run the odoo-bin cloc on it to check the number of LOCs contained inside the code. Let the FC know of the estimation and make sure they understand that this time estimation is purely on **Reviewing the App** itself, not for the completion of the task.
 
-Leave the task on "Analysis Stage"
-
-
-## Phase 2: Estimation of App Code Review
+## Phase 2: Estimation of App Development
 
 Firstly, FC has to make sure they have gathered all the requirements expected to be fulfilled from the third-party app itself. Put down all the information in points as clearly as possible.
 
