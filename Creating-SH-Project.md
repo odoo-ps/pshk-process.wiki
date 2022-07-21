@@ -12,14 +12,17 @@ Click on "Use This Template" to then launch into the following page
 ![sh2](https://github.com/odoo-ps/pshk-process/blob/master/img/create_sh/sh_2.png).  
 The recommended repository name is pshk-{company_name}.
 
-When the repository has been created, head over to [Odoo SH](https://www.odoo.sh/) and login with your credential.
+When the repository has been created, head over to [Odoo SH](https://www.odoo.sh/) and login with your credential. Access to the project home page and click on Create New.  
+
+Follow the following setup  
+![shnew](https://github.com/odoo-ps/pshk-process/blob/master/img/create_sh/sh_3.png)
 
 
 ![sh3](https://github.com/odoo-ps/pshk-process/blob/master/img/SH_Project/sh_3.png)  
 Once the main branch is finished built, drag it to the Production section.Create as many stagings as agreed by the client by forking it from "main". Please name at least one of the stagings as "staging"
 
 ![sh5](https://github.com/odoo-ps/pshk-process/blob/master/img/create_sh/sh_4.png)  
-Setup access of project through settings menu  
+Setup access of project through settings menu you see on the top of the page  
 
 ![sh6](https://github.com/odoo-ps/pshk-process/blob/master/img/SH_Project/sh_6.png)  
 Add the collaborators on who can have access to the SH project  
