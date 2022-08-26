@@ -19,7 +19,7 @@
 
 ## Image Batch Upload by Tech Team 
 
-- Reference: [Link](https://docs.google.com/document/d/1xlR9_fswbW1eUIEl1Z9zRNbKFbUZX8YznjLwHBGmNlc/edit?usp=sharing)
+- Reference: [Link](https://drive.google.com/drive/folders/1bfOyLJGNBtKQM8HSWX5c4NmYmGgQi-b6?usp=sharing)
 
 Currently, we provide two options for setting up the image upload data.
 
