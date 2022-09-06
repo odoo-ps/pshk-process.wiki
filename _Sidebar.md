@@ -14,6 +14,7 @@
 [Visual Code Setup](Visual-Code-Setup) <br/>
 [Creating New SH Project](Creating-SH-Project) <br/>
 [Upgrade/Migration Scripts (Technical)](Upgrade-Migration-Scripts) <br/>
+[Currency Rounding Script](Currency-Rounding-Script) <br/>
 
 ###### Development
 [Saas Customization](Saas-Customization) <br/>
