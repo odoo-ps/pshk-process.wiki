@@ -17,17 +17,18 @@
 ## What should be implemented?
 
 ### 👍  GO
-* Train the customer on a specific, standard and manual workflow
-* Basic configurations required: set up of the database (DB creation, users invitation, how to create a contact, a product,...)
+* **Train **the customer on a specific, standard and manual workflow
+* **Basic **configurations required: set up of the database (Database creation, users invitation, how to create a contact, a product,...)
 * “This is how you are going to work in Odoo”
 
 
 ### ❌  NO GO
-* Configurations to automate the flow (pricelists, payment terms,...)
-* Data Imports
+* Configurations to automate the workflow (pricelists, payment terms, access rights, record rules)
+* Data Importation
 * Customization & Development (presales, etc.)
 * PoC, Q&A, ...
 
 
+## Put it in Practice
 <img width="698" alt="4h pack in practice" src="https://user-images.githubusercontent.com/41351362/220068150-2399e5a3-b725-4418-ac21-66708bcff9d6.png">
 
