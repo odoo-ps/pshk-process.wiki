@@ -16,13 +16,13 @@
 
 ## What should be implemented?
 
-### 👍  GO
+### 👍  DOs
 * **Train **the customer on a specific, standard and manual workflow
 * **Basic **configurations required: set up of the database (Database creation, users invitation, how to create a contact, a product,...)
 * “This is how you are going to work in Odoo”
 
 
-### ❌  NO GO
+### ❌  DON'Ts
 * Configurations to automate the workflow (pricelists, payment terms, access rights, record rules)
 * Data Importation
 * Customization & Development (presales, etc.)
