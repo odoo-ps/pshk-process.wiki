@@ -1,12 +1,12 @@
-## In which context do we sell a starter pack?
+## In which context do we sell a starter pack to the client?
 
 ### 👍  GO
-* As a starter pack (only 1 pack)
-* For new customers (new DB)
-* For companies between 1 and 5 employees
-* No budget for 25 hours
-* With fully standard flows
-* IT-friendly
+* As a first starter pack (only 1 pack)
+* For New Customers and New Database
+* For small companies sized between 1-5 employees
+* No budget for 25 hours pack
+* Project implementation with fully standard flows
+* SPOC is IT-friendly
 
 
 ### ❌  NO GO
@@ -14,7 +14,7 @@
 * As an upsell to finish a project
 
 
-## To implement what?
+## What should be implemented?
 
 ### 👍  GO
 * Train the customer on a specific, standard and manual workflow
@@ -24,8 +24,8 @@
 
 ### ❌  NO GO
 * Configurations to automate the flow (pricelists, payment terms,...)
-* Imports
-* Customization & Dev (presales, etc.)
+* Data Imports
+* Customization & Development (presales, etc.)
 * PoC, Q&A, ...
 
 
