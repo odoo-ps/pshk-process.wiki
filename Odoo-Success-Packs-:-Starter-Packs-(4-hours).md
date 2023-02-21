@@ -1,6 +1,5 @@
-The goal of this Pack is to give an overview of what our FCs' work can bring to our customers' project implementation. We aim to upsell those customers for the full implementation once they can really evaluate the help we can bring to their company's transformation.
-
-Our main focus on those Packs is to bring as much added value as possible to our customers in such a limited amount of time.
+# Objective
+The goal of this Pack is to give an overview of what our FCs' work can bring to our customers' project implementation. We aim to upsell those customers for the full implementation once they can really evaluate the help we can bring to their company's transformation.Our main focus on those Packs is to bring as much added value as possible to our customers in such a limited amount of time.
 
 
 ## In which context do we sell a starter pack to the client?
