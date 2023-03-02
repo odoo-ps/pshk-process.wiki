@@ -27,6 +27,44 @@ Presales tickets need to cover a very specific question and not various business
 - Do the complete follow-up of the presales tickets on which you assigned yourself.
 - Log all information on the presales ticket if there some discussions on Discord or on an external platform
 
+# General Workflow
+Presales tickets contain 5 different topics:
+
+- Context
+  - Responsible: Sales
+  - Provide practical informations about the customer / database
+
+- Business Case
+  - Responsible: Sales (validated by customer)
+  - WHAT: Explain the need of the customer in terms of business; what does the customer want to achieve for their business, what is the extent of this need
+  - WHY: Why is this feature necessary for the customer, what’s the implication of this development for the customer’s business
+  - TIP: Create a presale when the business need is clear to you and when you’re ready to answer questions. Do not make any assumptions and do not copy/paste the information the customer gave you
+
+- Functional Specification
+  - Responsible: Functional Consultant
+  - HOW: Explain how Odoo can handle the business need, what should be the modifications to bring in Odoo to make this development work, which models should be impacted, where should we add items / etc.
+  - TIP: Use different types of support if needed to make things very clear (screenshot/video/other). The more information we have, the better we can estimate the development
+
+- Technical Specification
+  - Responsible: Technical Consultant
+  - Technical Analysis: tech stuff
+  - Dev hours: time to develop the feature (only on the TC side, develop the specific code)
+  - LoCs: estimation of the Lines of Code required for this development
+  - Estimation Reliability: Confidence we are putting in the evaluation of the time taken given the complexity / possible change requests
+  - TIP: If the need isn’t clear, provide a conservative estimation to avoid any issue during the Sales process
+
+- Total Estimation
+  - Responsible: Functional Consultant
+  - GOAL: provide a more comprehensive estimation given to the customer
+  - Include not only the development time by the Technical Consultant but also the time taken for the functional analysis, testing of the dev, training of the customer on this specific development
+  - Total: sum of all the hours taken for the development
+  - TIP: The ratio to apply is going to be different for each kind of development. The smaller the development the easier it is to give a good ratio, don’t hesitate to provide a conservative estimation for:
+    - Big developments
+    - Modifications in the existing workflows
+    - Reports
+    - Presales that are not fully clear to you or the Sales 
+
+
 # Different Stages
 ## New
 - This column is used for newly created tickets not completed by the Sales yet or on which you don't have enough information to provide a clear analysis (business need not complete, not clear or not explicit)
