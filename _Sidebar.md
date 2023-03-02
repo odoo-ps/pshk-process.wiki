@@ -7,6 +7,7 @@
 [Training Request](Technical-training-requests) <br/>
 [Third Party App](Third-Party-Application) <br/>
 [Third Party App for Sales](3rd-party-apps-guidelines-for-Sales) <br/>
+[Integrations for Sales and FC](Integrations-for-Sales-and-FC) <br/>
 [Saas to SH](Saas-to-SH)
 
 ###### Technical Process
