@@ -6,6 +6,7 @@
 [What counts as LOC](What-counts-as-LOC) <br/>
 [Training Request](Technical-training-requests) <br/>
 [Third Party App](Third-Party-Application) <br/>
+[Third Party App for Sales](3rd-party-apps-guidelines-for-Sales) <br/>
 [Saas to SH](Saas-to-SH)
 
 ###### Technical Process
