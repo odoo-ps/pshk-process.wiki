@@ -37,4 +37,10 @@ _e.g. it doesn’t make sense to have an integration to cover a few operations/d
     - We’re not taking responsibility for the eventual issues they could have with this integration
   - The external partner will have to implement this integration and train the user on this.
   - Training of the user can be more complex on our side as we don’t have the full information and ownership and what happened on the database.
-TLDR;
+
+
+**TLDR;**
+
+![3rdpartydocgithub](https://user-images.githubusercontent.com/35095526/222339521-e585f647-d621-4a71-99df-7274655341f4.png)
+
+
