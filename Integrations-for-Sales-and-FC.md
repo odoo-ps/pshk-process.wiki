@@ -5,7 +5,7 @@ Also, integrating Odoo with other softwares can be tricky and very time consumin
 **The first questions that need to be answered during the qualification are:**
 
 - What is the **purpose** of this integration?
-- Could it be covered in Odoo Standard with import of date or workarounds?
+- Could it be covered in Odoo Standard with import of data or workarounds?
 - Isn’t it better to adapt the current way of working and integrate this need in Odoo directly if possible?
 - What kind of integration does the customer need? Sending info from Odoo to another software? From another software to Odoo? Should the integration go both ways?
 - Does the service we want to integrate with have an [API](https://en.wikipedia.org/wiki/API)? 
@@ -25,7 +25,7 @@ If it's an integration with Inventory, should the stock levels be transferred to
 - We’ll not integrate an external website as it represents too many LoC
 - We can integrate an app developed in-house by the customer but we’ll need to do a GAP Analysis first
 - Accounting: we’ll not do it but we can consider it if the integration is really simple (import/export journal entries for example). We’ll need the context of this integration, a valid business reason and a complete scope to do so, and we’ll keep the decision to say no to this at any time
-- Bank Sync : **we’ll not do it**
+- Bank Synchronization : **we’ll not do it**
 - Payment acquirer: we can consider it but this will require a big GAP Analysis, a complete understanding of what they want to do and in what context. Payment acquirers are very hard to maintain and require a lot of LoCs, so it will be **VERY** costly for the customer and this could break anytime the payment acquirer changes its API
 - Logistic Carrier: similar to Payment Acquirer
 - EDI: case by case scenario
