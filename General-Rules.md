@@ -2,7 +2,8 @@
 * Any bug related to a development in production should be reported under the `PSHK Maintenance` project
 
 # Support of the day
-* Only works via a task, create one in the `PSHK Saas Custo` project under the `Help & Training` stage with the tag `PSHK-Help`
+* Never message directly the Tech of the day
+* He only works via a billable task, create one in the `PSHK Saas Custo` project under the `Help & Training` stage with the tag `PSHK-Help` and assign the Tech of the day to it
 * If you have a general question about processes or that is not linked to any project ask in the Discord channel `hk-tech`
 
 # SH Development
