@@ -7,7 +7,7 @@
 * If you have a general question about processes or that is not linked to any project ask in the Discord channel `hk-tech`
 
 # SH Development
-* We only make development for customers that have their repository hosted on the odoo-ps organisation
+* We only make development for customers that have their repository hosted on the odoo-ps organisation and pay maintenance
 
 # SAAS to SH Migration
 * There will be extra LOC as a result make sure you ask for an estimation if the customer cares
