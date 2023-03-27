@@ -7,6 +7,12 @@ Pre-requisite: Having Github Account & Odoo SH Account
 Once client has confirmed they want to move from a Saas DB to SH Database, and has confirmed the payment(subscription) to SH, you can create a ticket
 
 1. **Creating Odoo SH Project**. TC will take the task, move it to Help & Training. When done, TC will alert you that project has been created and added you to the list of users. This ticket is usually resolved quickly.
+Here is the required information:
+* Customer company name
+* Subscription code
+* FC github username
+* Server location ([Customer can use this page to decide](https://www.odoo.sh/latency))
+
 2. **Migrating Developments**. If there are developments attached to the Saas DB, note that these have to be migrated to SH version as well. Any studio customization used in a module will also be migrated to the module as to have no dependancy between studio and our developments.
 From this ticket, you will be given an estimation of time and LOC. The LoC here would refer to the **NEW LOC AFTER MIGRATION, NOT ADDITIONAL LOC**.
 
