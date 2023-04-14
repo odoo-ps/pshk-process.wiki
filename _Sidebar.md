@@ -25,8 +25,8 @@
 [Waiting for Client Go](3.-Waiting-For-Client-Go) <br/>
 [Planning](4.-Planning) <br/>
 [Development](5.-Development) <br/>
-[Functional Testing](6.-Functional-Testing) <br/>
-[Code Review](7.-Code-Review) <br/>
+[Code Review](6.-Code-Review) <br/>
+[Functional Testing](7.-Functional-Testing) <br/>
 [Client Validation](8.-Client-Validation) <br/>
 [Fail Validation](9.-Fail-Validation) <br/>
 [Merge](10.-Merge) <br/>
