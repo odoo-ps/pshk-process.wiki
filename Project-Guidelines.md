@@ -91,9 +91,8 @@ Stage where a task is created when the Sales Order is validated by the customer.
 ### Assigned
 Project assigned to a Business Analyst. This column makes the green button disappear automatically. The project will be ready to go to the next column once the handover is done with the Sales and that the Kickoff email is sent.
 Make sure the following information is correctly set:
-Reviewer: Salesperson of the subscription
-Task Owner (optional): If managed in PM/BA, both consultant are "Assignees" on the project
-Subscription (Extra info tab): Add the subscription of the customer
+* Reviewer: Salesperson of the subscription
+* Subscription (Extra info tab): Add the subscription of the customer
 
 Example:
 
